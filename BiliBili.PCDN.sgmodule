@@ -1,12 +1,8 @@
 #!name=哔哩哔哩屏蔽PCDN
-#!desc=哔哩哔哩走国内免流出口并屏蔽 PCDN 与 HTTPDNS，改善直播缓冲（261204 更新）
+#!desc=屏蔽哔哩哔哩 PCDN 节点与 HTTPDNS，只走官方节点，改善直播缓冲（261204 更新）
 #!category=功能增强
 
 [Rule]
-DOMAIN-SUFFIX,bilibili.com,国内免流
-DOMAIN-SUFFIX,bilivideo.com,国内免流
-DOMAIN-SUFFIX,bilivideo.cn,国内免流
-DOMAIN-SUFFIX,hdslb.com,国内免流
 DOMAIN,httpdns.bilivideo.com,REJECT
 DOMAIN-SUFFIX,mcdn.bilivideo.cn,REJECT
 DOMAIN-SUFFIX,szbdyd.com,REJECT
