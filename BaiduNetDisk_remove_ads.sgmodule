@@ -22,6 +22,9 @@ http-response-jq (?i)^https:\/\/pan\.baidu\.com\/feed\/kingkongdistrict\? '.data
 
 (?i)^https:\/\/pan\.baidu\.com\/recommend\/query\/list\? data-type=text data="{}" status-code=200 header="Content-Type:application/json"
 
+[URL Rewrite]
+^https:\/\/pan\.baidu\.com\/rest\/2\.0\/membership\/user\?method=gamecenter reject-dict
+
 [MITM]
 hostname = %APPEND% pan.baidu.com
 
