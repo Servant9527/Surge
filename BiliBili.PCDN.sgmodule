@@ -1,0 +1,10 @@
+#!name=哔哩哔哩屏蔽PCDN
+#!desc=屏蔽哔哩哔哩 PCDN 节点，只走官方节点，改善直播缓冲（261203 更新）
+#!category=功能增强
+
+[Rule]
+DOMAIN-SUFFIX,mcdn.bilivideo.cn,REJECT
+DOMAIN-SUFFIX,szbdyd.com,REJECT
+DOMAIN-SUFFIX,mountaintoys.cn,REJECT
+DOMAIN-SUFFIX,nexusedgeio.com,REJECT
+DOMAIN-SUFFIX,ahdohpiechei.com,REJECT
