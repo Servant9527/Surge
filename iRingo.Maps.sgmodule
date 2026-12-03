@@ -1,5 +1,5 @@
 #!name=苹果地图区域修改
-#!desc = 自定义 Maps app\n添加国际版功能\n自定义服务版本\n此模块也可以让苹果指南针显示当前位置经纬度和海拔
+#!desc = 自定义 Maps app（261203 更新）\n添加国际版功能\n自定义服务版本\n此模块也可以让苹果指南针显示当前位置经纬度和海拔
 #!icon = https://developer.apple.com/assets/elements/icons/maps/maps-128x128.png
 #!category=功能增强
 #!date = 2026-04-04 20:55:24
