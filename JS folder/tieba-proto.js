@@ -63,7 +63,11 @@ if(resStatus !== 200) {
             getFeedAdResIdlObj.data?.pbComment]
             .filter(arr => arr?.length > 0);
         if(appArr.length){
-            appArr.forEach(arr => removeGoodsInfo(arr));
+            if(getFeedAdResIdlObj.data?.recom) getFeedAdResIdlObj.data.recom = [];
+            if(getFeedAdResIdlObj.data?.frs) getFeedAdResIdlObj.data.frs = [];
+            if(getFeedAdResIdlObj.data?.pbBanner) getFeedAdResIdlObj.data.pbBanner = [];
+            if(getFeedAdResIdlObj.data?.pbComment) getFeedAdResIdlObj.data.pbComment = [];
+            console.log('清空getFeedAd广告数组');
             body = GetFeedAdResIdl.toBinary(getFeedAdResIdlObj);
         } else {
             console.log(`无需处理getFeedAd`);
@@ -72,7 +76,7 @@ if(resStatus !== 200) {
     } else if (url.includes("b/ad/adBid")) {
         console.log('贴吧-adBid');
         const adBidResIdlObj = AdBidResIdl.fromBinary(binaryBody,{readUnknownField: true});
-        removeGoodsInfo(adBidResIdlObj.data?.bannerList?.app);
+        if(adBidResIdlObj.data?.bannerList?.app?.length) { adBidResIdlObj.data.bannerList.app = []; console.log('清空adBid广告数组'); }
         if(adBidResIdlObj.data?.bannerList?.pbBannerAd) {
             adBidResIdlObj.data.bannerList.pbBannerAd = null;
             console.log(`去除pbBannerAd`);
@@ -154,7 +158,7 @@ if(resStatus !== 200) {
         }
 
         const personalizedResIdlObj = PersonalizedResIdl.fromBinary(binaryBody,{readUnknownField: true});
-        removeGoodsInfo(personalizedResIdlObj.data.bannerList?.app);
+        if(personalizedResIdlObj.data.bannerList?.app?.length) { personalizedResIdlObj.data.bannerList.app = []; console.log('清空推荐页banner广告数组'); }
         personalizedResIdlObj.data.threadList = removeThread(personalizedResIdlObj.data.threadList,
             +argOptions.per_filter_video_thread);
         if(personalizedResIdlObj.data.liveAnswer){
