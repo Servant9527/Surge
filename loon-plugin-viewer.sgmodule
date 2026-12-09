@@ -11,4 +11,7 @@ hostname = %APPEND% kelee.one, hub.kelee.one
 [Header Rewrite]
 http-request ^https?://kelee.one/ header-replace User-Agent Egern/1.0
 http-request ^https?://hub.kelee.one/ header-replace User-Agent Egern/1.0
-http-response ^https?://kelee.one/.*\.lpx header-replace Content-Type text/plain; charset=utf-8
+http-response ^https?://kelee.one/.*\.lpx header-replace Content-Type text/plain;charset=utf-8
+
+[Script]
+kelee-bom = type=http-response, pattern=^https?://kelee.one/.*\.lpx, requires-body=true, script-path=https://raw.githubusercontent.com/Servant9527/Surge/main/kelee-bom.js
