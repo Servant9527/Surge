@@ -20,3 +20,4 @@ http-response-jq (?i)^https:\/\/consumer\.fcbox\.com\/v1\/dynamicConfig\/findTab
 
 [MITM]
 hostname = %APPEND% consumer.fcbox.com, dsp.fcbox.com
+
