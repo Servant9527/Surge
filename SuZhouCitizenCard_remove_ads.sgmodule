@@ -6,3 +6,4 @@
 
 [MITM]
 hostname = %APPEND% newapp2.szsmk.com
+
