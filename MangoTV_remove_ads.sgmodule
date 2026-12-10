@@ -40,3 +40,4 @@ http-response-jq (?i)^https:\/\/comment\.mgtv\.com\/v\d\/comment\/getCommentList
 
 [MITM]
 hostname = %APPEND% dc?.bz.mgtv.com, mobileso.bz.mgtv.com, damang.api.mgtv.com, hb-boom.api.mgtv.com, mobile.api.mgtv.com, mobile.api.hunantv.com, me.bz.mgtv.com, mobile-thor.api.mgtv.com
+
