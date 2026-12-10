@@ -21,3 +21,4 @@ http-response-jq (?i)^https:\/\/api-one-wscn\.awtmt\.com\/\/apiv1\/kvconfig\/ite
 
 [MITM]
 hostname = %APPEND% api-one-wscn.awtmt.com
+
