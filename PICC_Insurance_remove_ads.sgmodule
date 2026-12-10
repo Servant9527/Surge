@@ -12,8 +12,8 @@
 (?i)^https:\/\/zgrb\.epicc\.com\.cn\/G-HAPP\/h\/headlines\/queryHeadlines - reject
 
 [Script]
-移除主页推广 = type=http-response, pattern=^https:\/\/zgrb\.epicc\.com\.cn\/G-HAPP\/a\/config\/homeInit\/v3, script-path=https://cdn.jsdelivr.net/gh/Servant9527/Surge@main/PICC_Insurance_PICC_Insurance_remove_ads.js, requires-body=true
-移除我的页面推广 = type=http-response, pattern=^https:\/\/zgrb\.epicc\.com\.cn\/G-HAPP\/mpageconfig\/myPageConfigList\/v3, script-path=https://cdn.jsdelivr.net/gh/Servant9527/Surge@main/PICC_Insurance_PICC_Insurance_remove_ads.js, requires-body=true
+移除主页推广 = type=http-response, pattern=^https:\/\/zgrb\.epicc\.com\.cn\/G-HAPP\/a\/config\/homeInit\/v3, script-path=https://cdn.jsdelivr.net/gh/Servant9527/Surge@main/JS%20folder/PICC_Insurance_PICC_Insurance_remove_ads.js, requires-body=true
+移除我的页面推广 = type=http-response, pattern=^https:\/\/zgrb\.epicc\.com\.cn\/G-HAPP\/mpageconfig\/myPageConfigList\/v3, script-path=https://cdn.jsdelivr.net/gh/Servant9527/Surge@main/JS%20folder/PICC_Insurance_PICC_Insurance_remove_ads.js, requires-body=true
 
 [MITM]
 hostname = %APPEND% zgrb.epicc.com.cn
