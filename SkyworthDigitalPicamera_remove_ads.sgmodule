@@ -9,3 +9,4 @@
 
 [MITM]
 hostname = %APPEND% app.skyworthdigitaliot.com
+
