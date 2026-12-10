@@ -16,3 +16,4 @@ http-response-jq (?i)^https:\/\/api-2\.duitang\.com\/napi\/settings\/ 'delpaths(
 
 [MITM]
 hostname = %APPEND% www.duitang.com, api-2.duitang.com, meta.duitang.com
+
