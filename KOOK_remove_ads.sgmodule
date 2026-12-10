@@ -14,3 +14,4 @@ http-response-jq (?i)^https:\/\/www\.kookapp\.cn\/api\/v3\/discover\/tab-list\? 
 
 [MITM]
 hostname = %APPEND% m.kookapp.cn, www.kookapp.cn
+
