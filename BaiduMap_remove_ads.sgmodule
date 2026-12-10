@@ -22,3 +22,4 @@ http-response-jq (?i)^https:\/\/newclient\.map\.baidu\.com\/living\/nearby\/api\
 
 [MITM]
 hostname = %APPEND% afd.baidu.com, newclient.map.baidu.com, yongche.baidu.com, ecom.map.baidu.com
+
