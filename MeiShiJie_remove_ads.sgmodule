@@ -9,3 +9,4 @@ http-response-jq (?i)^https:\/\/newapi\.meishi\.cc\/indexnew\/home_feeds "if .da
 
 [MITM]
 hostname = %APPEND% newapi.meishi.cc
+
