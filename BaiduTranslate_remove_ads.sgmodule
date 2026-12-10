@@ -16,3 +16,4 @@ http-response-jq (?i)^https:\/\/fanyi-app\.baidu\.com\/transapp\/recitewd\/mypla
 
 [MITM]
 hostname = %APPEND% fanyi-app.baidu.com
+
