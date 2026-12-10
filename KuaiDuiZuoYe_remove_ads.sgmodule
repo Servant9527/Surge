@@ -19,3 +19,4 @@ http-response-jq (?i)^https:\/\/www\.kuaiduizuoye\.com\/codesearch\/aid\/home$ '
 
 [MITM]
 hostname = %APPEND% www.kuaiduizuoye.com, apivip.kuaiduizuoye.com
+
