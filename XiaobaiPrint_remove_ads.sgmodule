@@ -19,3 +19,4 @@ http-response-jq (?i)^https:\/\/epbox\.gongfudou\.com\/graphql$ "if (.data.page.
 
 [MITM]
 hostname = %APPEND% epbox.gongfudou.com, epbox.gongfudou.com
+
