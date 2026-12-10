@@ -12,3 +12,4 @@ http-response-jq (?i)^https:\/\/api\.posters\.meitu\.com\/common\/init\.json 'de
 
 [MITM]
 hostname = %APPEND% api.posters.meitu.com
+
