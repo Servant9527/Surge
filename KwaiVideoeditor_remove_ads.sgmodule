@@ -16,3 +16,4 @@ http-response-jq (?i)^https:\/\/api\.kmovie\.gifshow\.com\/rest\/n\/kmovie\/app\
 
 [MITM]
 hostname = %APPEND% api.kmovie.gifshow.com
+
