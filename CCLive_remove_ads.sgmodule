@@ -19,3 +19,4 @@ http-response-jq (?i)^https:\/\/api\.cc\.163\.com\/v\d\/entpage\/live_navbar_mob
 
 [MITM]
 hostname = %APPEND% api.cc.163.com, cc.163.com, mshare.cc.163.com, appapi.cc.163.com
+
