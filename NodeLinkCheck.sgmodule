@@ -4,3 +4,6 @@
 #!category=节点检测
 #!date=2026-12-10
 
+[Script]
+代理链路检测 = type=generic, script-path=https://kelee.one/Resource/JavaScript/NodeLinkCheck/NodeLinkCheck.js
+
