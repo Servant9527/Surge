@@ -22,3 +22,4 @@ http-response-jq (?i)^https:\/\/appwk\.baidu\.com\/appapi\/forum\/feed\?reqMode=
 
 [MITM]
 hostname = %APPEND% appwk.baidu.com, tanbi.baidu.com
+
