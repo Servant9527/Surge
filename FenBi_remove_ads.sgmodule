@@ -22,3 +22,4 @@ http-response-jq (?i)^https:\/\/ke\.fenbi\.com\/(iphone|ipad)\/v3\/apps\/config\
 
 [MITM]
 hostname = %APPEND% keapi.fenbi.com, market-api.fenbi.com, ke.fenbi.com, hera-webapp.fenbi.com
+
