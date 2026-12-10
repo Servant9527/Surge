@@ -53,7 +53,7 @@ function render(data) {
     lines.push("🇨🇳 国内免流:" + padLeft(cn.total.toFixed(1) + "G", 8) + "↓" + padLeft(cn.rx.toFixed(1) + "G", 7) + " ↑" + padLeft(cn.tx.toFixed(1) + "G", 7) + (cn.off ? " (" + cn.off + "台离线)" : ""));
     lines.push("🇸🇬 国外免流:" + padLeft(sg.total.toFixed(1) + "G", 8) + "↓" + padLeft(sg.rx.toFixed(1) + "G", 7) + " ↑" + padLeft(sg.tx.toFixed(1) + "G", 7) + (sg.off ? " (" + sg.off + "台离线)" : ""));
     lines.push("");
-    for (const m of j.machines) {
+    for (const m of [...j.machines].sort((a,b)=>(a.name.startsWith("BJ")?1:0)-(b.name.startsWith("BJ")?1:0))) {
       if (m.status !== "ok") {
         lines.push(flagFor(m.name) + " " + padRight(displayName(m.name) + ":", 9) + "离线");
         continue;
