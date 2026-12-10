@@ -18,3 +18,4 @@ http-response-jq (?i)^https:\/\/ask\.zhaopin\.com\/plat-zqa-server\/home\/\d\.\d
 
 [MITM]
 hostname = %APPEND% ask.zhaopin.com, cgate.zhaopin.com
+
