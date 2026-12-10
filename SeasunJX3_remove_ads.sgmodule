@@ -12,3 +12,4 @@ real-ip=*-update.xoyocdn.com, xg-flow.xoyo.com
 
 [MITM]
 hostname = %APPEND% jx3comm.xoyocdn.com
+
