@@ -1,0 +1,11 @@
+#!name=知识星球去水印
+#!desc=移除内容的水印编号（2026-12-10 更新）
+#!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/UnnooQuan.png
+#!category=功能增强
+#!date=2026-12-10
+
+[Body Rewrite]
+http-response (?i)^https:\/\/articles\.zsxq\.com\/inline_form\/id_[a-z0-9]+\.html group_enable_watermark true
+
+[MITM]
+hostname = %APPEND% api.zsxq.com

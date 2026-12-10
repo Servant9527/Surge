@@ -1,18 +1,17 @@
 #!name=12306去广告
-#!desc=过滤12306应用内广告及开屏广告\n@RuCu6, @可莉🅥
+#!desc=过滤12306应用内广告及开屏广告（2026-12-10 更新）
+#!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/12306.png
 #!category=去广告
-#!URL=https://kelee.one/Tool/Loon/Lpx/12306_remove_ads.lpx
 #!date=2026-12-10
 
 [Rule]
-DOMAIN,ad.12306.cn,DIRECT,extended-matching
+DOMAIN, ad.12306.cn, DIRECT
 
 [Body Rewrite]
-http-response-jq (?i)^https://ad\.12306\.cn/ad/ser/getAdList$ 'delpaths([["materialsList"]])'
-http-response-jq (?i)^https://ad\.12306\.cn/ad/ser/getAdList$ 'delpaths([["advertParam"]])'
+http-response-jq (?i)^https:\/\/ad\.12306\.cn\/ad\/ser\/getAdList$ 'delpaths([["materialsList"], ["advertParam"]])'
 
 [Script]
-移除12306应用内广告 = type=http-request,pattern=(?i)^https://mobile\.12306\.cn/otsmobile/app/mgs/mgw\.htm$,script-path=https://cdn.jsdelivr.net/gh/Repcz/Tool@X/Loon/Script/12306/12306_remove_ads.js
+移除12306应用内广告 = type=http-request, pattern=^https:\/\/mobile\.12306\.cn\/otsmobile\/app\/mgs\/mgw\.htm$, script-path=https://kelee.one/Resource/JavaScript/12306/12306_remove_ads.js
 
 [MITM]
 hostname = %APPEND% ad.12306.cn, mobile.12306.cn

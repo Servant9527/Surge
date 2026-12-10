@@ -1,0 +1,10 @@
+#!name=Telegram重定向
+#!desc=适用于安装了多个不同Telegram客户端的用户，用于在指定客户端中打开公开或私有群组及频道的Telegram短链。（2026-12-10 更新）
+#!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/Telegram.png
+#!category=去广告
+#!date=2026-12-10
+#!arguments=app:"\"tg\""
+#!arguments-desc=app: 客户端\n指定跳转的客户端\n可选值: "tg", "sg", "turrit", "ime", "ng", "lingo"
+
+[MITM]
+hostname = %APPEND% t.me
