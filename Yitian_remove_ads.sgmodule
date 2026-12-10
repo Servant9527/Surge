@@ -13,3 +13,4 @@ http-response-jq (?i)^https:\/\/(m2u-api\.getkwai|api-m2u\.kuaishou)\.com\/api-s
 
 [MITM]
 hostname = %APPEND% m2u-api.getkwai.com, api-m2u.kuaishou.com
+
