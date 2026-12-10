@@ -17,3 +17,4 @@ http-response-jq (?i)^https:\/\/api\.xiachufang\.com\/v2\/homepage\/ranking_list
 
 [MITM]
 hostname = %APPEND% api.xiachufang.com
+
