@@ -10,3 +10,4 @@ http-response-jq (?i)^https:\/\/api-shoulei-ssl\.xunlei\.com\/flowhub\/v1\/slots
 
 [MITM]
 hostname = %APPEND% conf-m-ssl.xunlei.com, api-shoulei-ssl.xunlei.com
+
