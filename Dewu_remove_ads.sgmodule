@@ -21,3 +21,4 @@ http-response-jq (?i)^https:\/\/app\.dewu\.com\/identify-discovery\/v1\/discover
 
 [MITM]
 hostname = %APPEND% app.dewu.com
+
