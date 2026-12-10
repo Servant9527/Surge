@@ -18,3 +18,4 @@ http-response-jq (?i)^https:\/\/api\.bevol\.com\/trialbox\/shop\/app\/homePage$ 
 
 [MITM]
 hostname = %APPEND% api.bevol.com
+
