@@ -13,7 +13,7 @@ http-response-jq (?i)^https:\/\/energy\.xiaojukeji\.com\/am\/marketing\/api\/mem
 (?i)^https:\/\/energy\.xiaojukeji\.com\/station-api\/search\/preWords$ data-type=text data="{}" status-code=200 header="Content-Type:application/json"
 
 [Script]
-小桔充电页面 = type=http-response, pattern=^https:\/\/am\.didistatic\.com\/static\/am\/cf-terminal\/epower\/epower-thanos-app\/\d+\.\d+\.\d+\/pages\/people\/index\.js$, script-path=https://cdn.jsdelivr.net/gh/Servant9527/Surge@main/XiaojukejiCharge_mock.js, requires-body=false
+小桔充电页面 = type=http-response, pattern=^https:\/\/am\.didistatic\.com\/static\/am\/cf-terminal\/epower\/epower-thanos-app\/\d+\.\d+\.\d+\/pages\/people\/index\.js$, script-path=https://cdn.jsdelivr.net/gh/Servant9527/Surge@main/JS%20folder/XiaojukejiCharge_mock.js, requires-body=false
 
 [MITM]
 hostname = %APPEND% energy.xiaojukeji.com, am.didistatic.com

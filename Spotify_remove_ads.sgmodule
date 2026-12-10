@@ -13,7 +13,7 @@ AND, ((DOMAIN-SUFFIX, spotify.com), (PROTOCOL, QUIC)), REJECT
 (?i)^https:\/\/(?:\w+-spclient|spclient\.wg)\.spotify\.com(?::443)?\/pendragon\/ data-type=text data="{}" status-code=200 header="Content-Type:application/json"
 
 [Script]
-Protobuf处理 = type=http-response, pattern=^https:\/\/(?:\w+-spclient|spclient\.wg)\.spotify\.com(?::443)?\/(?:bootstrap|user-customization-service), script-path=https://cdn.jsdelivr.net/gh/Servant9527/Surge@main/Spotify_Spotify_remove_ads.js, requires-body=true, binary-body-mode=true, timeout=5, argument="[\"{{{tab\"]"
+Protobuf处理 = type=http-response, pattern=^https:\/\/(?:\w+-spclient|spclient\.wg)\.spotify\.com(?::443)?\/(?:bootstrap|user-customization-service), script-path=https://cdn.jsdelivr.net/gh/Servant9527/Surge@main/JS%20folder/Spotify_Spotify_remove_ads.js, requires-body=true, binary-body-mode=true, timeout=5, argument="[\"{{{tab\"]"
 
 [MITM]
 hostname = %APPEND% *-spclient.spotify.com, spclient.wg.spotify.com
