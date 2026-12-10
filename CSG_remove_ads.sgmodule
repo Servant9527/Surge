@@ -13,3 +13,4 @@ http-response-jq (?i)^https:\/\/95598\.csg\.cn\/mp\/mpaas\/mgw\.htm$ "if .info |
 
 [MITM]
 hostname = %APPEND% 95598.csg.cn
+
