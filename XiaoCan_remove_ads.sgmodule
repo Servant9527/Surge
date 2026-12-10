@@ -14,3 +14,4 @@ http-request (?i)^https:\/\/gw\.xiaocantech\.com\/rpc methodname null
 
 [MITM]
 hostname = %APPEND% gw.xiaocantech.com, web2.realtech-inc.com, sdk.1rtb.net
+
