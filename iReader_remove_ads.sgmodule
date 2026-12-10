@@ -21,3 +21,4 @@ http-response-jq (?i)^https:\/\/(webboot\.zhangyue\.com|ih2\.ireader\.com)\/book
 
 [MITM]
 hostname = %APPEND% webboot.zhangyue.com, ih2.ireader.com
+
