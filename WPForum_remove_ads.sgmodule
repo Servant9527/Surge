@@ -12,3 +12,4 @@ http-response-jq (?i)^https:\/\/api\.wfdata\.club\/v2\/yesfeng\/slideshow\? ".da
 
 [MITM]
 hostname = %APPEND% api.wfdata.club
+
