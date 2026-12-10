@@ -20,3 +20,4 @@
 
 [MITM]
 hostname = %APPEND% appc.qixin.com, appc-v6.qixin.com, qxb-minicode-pic-osscache.qixin.com
+
