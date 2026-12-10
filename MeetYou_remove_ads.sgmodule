@@ -16,3 +16,4 @@ http-response-jq (?i)^https:\/\/common\.seeyouyima\.com\/v2\/conf_list$ 'delpath
 
 [MITM]
 hostname = %APPEND% circle.seeyouyima.com, circle.xmseeyouyima.com, common.seeyouyima.com
+
