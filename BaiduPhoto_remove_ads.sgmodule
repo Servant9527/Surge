@@ -13,3 +13,4 @@ http-response-jq (?i)^https:\/\/mbd\.baidu\.com\/ccs\/v1\/start\/confsync\? 'del
 
 [MITM]
 hostname = %APPEND% pan.baidu.com, mbd.baidu.com
+
