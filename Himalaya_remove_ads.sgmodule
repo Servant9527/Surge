@@ -38,3 +38,4 @@ http-response-jq (?i)^https:\/\/(mobile|mobilehera|mobwsa)\.ximalaya\.com\/mobil
 
 [MITM]
 hostname = %APPEND% gslbali.ximalaya.com, search.ximalaya.com, searchwsa.ximalaya.com, mobile.ximalaya.com, mobilehera.ximalaya.com, mobwsa.ximalaya.com, m.ximalaya.com, mwsa.ximalaya.com
+
