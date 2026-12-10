@@ -9,3 +9,4 @@ http-response (?i)^https:\/\/articles\.zsxq\.com\/inline_form\/id_[a-z0-9]+\.htm
 
 [MITM]
 hostname = %APPEND% api.zsxq.com
+
