@@ -16,3 +16,4 @@ http-response-jq (?i)^https:\/\/mapi\.mafengwo\.cn\/sales\/home\/get_header\/v3\
 
 [MITM]
 hostname = %APPEND% mapi.mafengwo.cn
+
