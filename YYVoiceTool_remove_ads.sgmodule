@@ -17,3 +17,4 @@ http-response-jq (?i)^https:\/\/yuyin-api\.baizhanlive\.com\/postsquare\/college
 
 [MITM]
 hostname = %APPEND% yuyin-api.baizhanlive.com, web.yy.com
+
