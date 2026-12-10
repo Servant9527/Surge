@@ -18,3 +18,4 @@ http-response (?i)^https:\/\/userapi\.qiekj\.com\/integralGoods\/queryIntegralGo
 
 [MITM]
 hostname = %APPEND% userapi.qiekj.com
+
