@@ -23,3 +23,4 @@ http-response-jq (?i)^https:\/\/lzmh\.lz-qs\.com:6025\/lzmh_app_api\/api\/v2\/us
 
 [MITM]
 hostname = %APPEND% lzmh.lz-qs.com, yuudnn.lz-qs.com
+
