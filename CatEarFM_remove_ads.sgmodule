@@ -23,3 +23,4 @@ http-response-jq (?i)^https:\/\/app\.missevan\.com\/site\/get-top$ 'delpaths([["
 
 [MITM]
 hostname = %APPEND% app.missevan.com, data.missevan.com, fm.missevan.com
+
