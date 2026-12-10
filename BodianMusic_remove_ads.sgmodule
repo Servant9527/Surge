@@ -30,3 +30,4 @@ http-response-jq (?i)^https:\/\/bd-api\.kuwo\.cn\/api\/comments\/v3\/topInfo\? '
 
 [MITM]
 hostname = %APPEND% bd-api.kuwo.cn
+
