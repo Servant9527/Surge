@@ -9,3 +9,4 @@ http-response-jq (?i)^https:\/\/api-http2\.tumblr\.com\/v2\/config$ 'delpaths([[
 
 [MITM]
 hostname = %APPEND% api-http2.tumblr.com
+
