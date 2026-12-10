@@ -16,3 +16,4 @@ http-response (?i)^https:\/\/bbs-api-ab\.miyoushe\.com\/teenager\/api\/info$ dat
 
 [MITM]
 hostname = %APPEND% bbs-api.miyoushe.com, bbs-api-ab.miyoushe.com
+
