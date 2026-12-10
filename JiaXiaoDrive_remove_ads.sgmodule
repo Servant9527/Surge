@@ -16,3 +16,4 @@ http-response-jq (?i)http-response 'delpaths([["^https:\\/\\/api\\.ksedt\\.com\\
 
 [MITM]
 hostname = %APPEND% richmanrules.ksedt.com, gouche.ksedt.com, muses.ksedt.com, op.ksedt.com, api.ksedt.com
+
