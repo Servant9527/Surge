@@ -5,7 +5,7 @@
 #!date=2026-12-10
 
 [Script]
-去广告 = type=http-response, pattern=^https:\/\/api\.dianyinduoduo\.com\/v4\/config\.php\?, script-path=https://kelee.one/Resource/JavaScript/DjDuoDuo/DjDuoDuo_remove_ads.js, requires-body=true
+去广告 = type=http-response, pattern=^https:\/\/api\.dianyinduoduo\.com\/v4\/config\.php\?, script-path=https://cdn.jsdelivr.net/gh/Servant9527/Surge@main/DjDuoDuo_DjDuoDuo_remove_ads.js, requires-body=true
 
 [MITM]
 hostname = %APPEND% api.dianyinduoduo.com
