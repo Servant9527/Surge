@@ -10,3 +10,4 @@ http-response-jq (?i)^https:\/\/api-release\.wuta-cam\.com\/ad_tree$ ".regular.h
 
 [MITM]
 hostname = %APPEND% api-release.wuta-cam.com
+
