@@ -8,6 +8,7 @@
 
 [Script]
 {{{CaptureCookie}}}捕获Cookie = type=http-request, pattern=^https:\/\/moapi\.wps\.cn\/app\/ios\/v1\/app$, script-path=https://kelee.one/Resource/JavaScript/WPS/WPS_checkin.js, requires-body=true
+WPS每日签到 = type=cron, cronexp={{{CRONEXP}}}, script-path=https://kelee.one/Resource/JavaScript/WPS/WPS_checkin.js, timeout=120, argument="[\"{{{AK}}}\", \"{{{SK}}}\", \"{{{MAX_RETRIES}}}\"]"
 
 [MITM]
 hostname = %APPEND% moapi.wps.cn
