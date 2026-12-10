@@ -13,3 +13,4 @@ http-response-jq (?i)^https:\/\/gl-cn-api\.ecovacs\.cn\/v3\/private\/ ".data.nav
 
 [MITM]
 hostname = %APPEND% gl-cn-api.ecovacs.cn, api-app.dc-cn.cn.ecouser.net
+
