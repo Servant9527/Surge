@@ -10,3 +10,4 @@ URL-REGEX, "^https:\/\/a\.881903\.com\/v\d\/app\/game\/.*", REJECT-DROP
 
 [MITM]
 hostname = %APPEND% a.881903.com
+
