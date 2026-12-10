@@ -20,3 +20,4 @@ http-response-jq (?i)^https:\/\/gateway\.kugou\.com\/youth\/v1\/yueku\/tab\? ".d
 
 [MITM]
 hostname = %APPEND% gateway.kugou.com
+
