@@ -12,3 +12,4 @@ http-response-jq (?i)^https:\/\/open-cms-api\.uc\.cn\/open-cms\? 'delpaths([["re
 
 [MITM]
 hostname = %APPEND% open-cms-api.quark.cn, stars.shuqireader.com
+
