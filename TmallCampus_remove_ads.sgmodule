@@ -16,3 +16,4 @@ http-response-jq (?i)^https:\/\/acs\.m\.taobao\.com\/gw\/mtop\.tmall\.campus\.gu
 
 [MITM]
 hostname = %APPEND% acs.m.taobao.com
+
