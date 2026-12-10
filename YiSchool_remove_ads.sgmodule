@@ -13,3 +13,4 @@ http-response-jq (?i)^https:\/\/compus\.xiaofubao\.com\/compus\/application\/get
 
 [MITM]
 hostname = %APPEND% compus.xiaofubao.com
+
