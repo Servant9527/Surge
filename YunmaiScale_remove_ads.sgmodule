@@ -15,3 +15,4 @@ http-response-jq (?i)^https:\/\/apisvr\.iyunmai\.com\/api\/ios\/apps\/get-online
 
 [MITM]
 hostname = %APPEND% yunmai.sfo-tx-beijing-02.saas.sensorsdata.cn, apisvr.iyunmai.com, restapi.iyunmai.com
+
