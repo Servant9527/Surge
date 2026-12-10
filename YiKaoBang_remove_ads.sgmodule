@@ -10,3 +10,4 @@
 
 [MITM]
 hostname = %APPEND% api.yikaobang.com.cn
+
