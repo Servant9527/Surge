@@ -17,3 +17,4 @@ http-response-jq (?i)^https:\/\/res-pub\.huazhu\.com\/frontconf\/tabbarconfig_45
 
 [MITM]
 hostname = %APPEND% hweb-manager.huazhu.com, hweb-hotel.huazhu.com, res-pub.huazhu.com
+
