@@ -36,3 +36,4 @@ http-response-jq (?i)^https?:\/\/maicai\.api\.ddxq\.mobi\/homeApi\/homeFlowDetai
 
 [MITM]
 hostname = %APPEND% 119.29.29.*, maicai.api.ddxq.mobi, user.api.ddxq.mobi
+
