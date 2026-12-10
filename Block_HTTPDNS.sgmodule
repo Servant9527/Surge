@@ -1,7 +1,7 @@
 #!name=HTTPDNS拦截器
 #!desc=此插件是所有去广告插件的依赖，拦截常见的HTTPDNS服务，以确保这些请求都能够在Loon的DNS框架下工作。（2026-12-10 更新）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/Other_icon/120px/HTTPDNS.png
-#!category=去广告, 依赖
+#!category=去广告
 #!date=2026-12-10
 
 [Rule]
