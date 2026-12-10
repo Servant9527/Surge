@@ -22,3 +22,4 @@ http-response-jq (?i)^https:\/\/gw-cn\.jiaoliuqu\.com\/bbs\/v5\/Home\/getHomePag
 
 [MITM]
 hostname = %APPEND% gw-cn.jiaoliuqu.com
+
