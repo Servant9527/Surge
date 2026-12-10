@@ -12,7 +12,7 @@
 (?i)^https:\/\/base\.mkzcdn\.com\/advert\/app\/user\/slide\d\/v\d\/ data-type=text data="{}" status-code=200 header="Content-Type:application/json"
 
 [Script]
-配置修改 = type=http-response, pattern=^https:\/\/base\.mkzcdn\.com\/app\/config\/, script-path=https://kelee.one/Resource/JavaScript/MKZ/MKZ_remove_ads.js, requires-body=true
+配置修改 = type=http-response, pattern=^https:\/\/base\.mkzcdn\.com\/app\/config\/, script-path=https://cdn.jsdelivr.net/gh/Servant9527/Surge@main/MKZ_MKZ_remove_ads.js, requires-body=true
 
 [MITM]
 hostname = %APPEND% base.mkzcdn.com
