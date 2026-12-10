@@ -13,3 +13,4 @@ DOMAIN-SUFFIX, wxs.qq.com, REJECT
 
 [MITM]
 hostname = %APPEND% mp.weixin.qq.com
+
