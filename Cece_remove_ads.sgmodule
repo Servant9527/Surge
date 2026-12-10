@@ -28,3 +28,4 @@ http-response (?i)^https:\/\/api\.cece\.com\/common\/app\/risk_entrance\? data.a
 
 [MITM]
 hostname = %APPEND% api.cece.com
+
