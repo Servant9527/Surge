@@ -14,3 +14,4 @@ http-response-jq (?i)^https:\/\/i\.ilife798\.com\/api\/v\d\/acc\/login$ 'delpath
 
 [MITM]
 hostname = %APPEND% i.ilife798.com
+
