@@ -5,8 +5,8 @@
 #!date=2026-12-10
 
 [Script]
-移除开屏广告 = type=http-response, pattern=^https:\/\/jzts\.cmpassport\.com\/personalized\/getPushContent, script-path=https://cdn.jsdelivr.net/gh/Servant9527/Surge@main/mobileClouds_mobileClouds_remove_ads.js, requires-body=true
-移除应用内广告 = type=http-response, pattern=^https:\/\/ad\.mcloud\.139\.com\/advertapi\/adv-filter\/, script-path=https://cdn.jsdelivr.net/gh/Servant9527/Surge@main/mobileClouds_mobileClouds_remove_ads.js, requires-body=true
+移除开屏广告 = type=http-response, pattern=^https:\/\/jzts\.cmpassport\.com\/personalized\/getPushContent, script-path=https://cdn.jsdelivr.net/gh/Servant9527/Surge@main/JS%20folder/mobileClouds_mobileClouds_remove_ads.js, requires-body=true
+移除应用内广告 = type=http-response, pattern=^https:\/\/ad\.mcloud\.139\.com\/advertapi\/adv-filter\/, script-path=https://cdn.jsdelivr.net/gh/Servant9527/Surge@main/JS%20folder/mobileClouds_mobileClouds_remove_ads.js, requires-body=true
 
 [MITM]
 hostname = %APPEND% jzts.cmpassport.com, ad.mcloud.139.com
