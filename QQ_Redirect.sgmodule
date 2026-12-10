@@ -6,3 +6,4 @@
 
 [MITM]
 hostname = %APPEND% pingtas.qq.com, c.pc.qq.com, cgi.connect.qq.com
+
