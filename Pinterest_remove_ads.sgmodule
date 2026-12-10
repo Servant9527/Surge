@@ -10,3 +10,4 @@ http-response-jq (?i)^https:\/\/api\.pinterest\.com\/v\d\/pins\/\d+\/related\/mo
 
 [MITM]
 hostname = %APPEND% api.pinterest.com
+
