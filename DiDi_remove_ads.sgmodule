@@ -42,3 +42,4 @@ http-response-jq (?i)^https:\/\/common\.diditaxi\.com\.cn\/user_common\/itinerar
 
 [MITM]
 hostname = %APPEND% as.xiaojukeji.com, conf.diditaxi.com.cn, common.diditaxi.com.cn, res.xiaojukeji.com, api.udache.com, daijia.kuaidadi.com, htwkop-st.xiaojukeji.com, htwkop.xiaojukeji.com, freight.xiaojukeji.com, poi.map.xiaojukeji.com
+
