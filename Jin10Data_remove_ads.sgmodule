@@ -14,3 +14,4 @@
 
 [MITM]
 hostname = %APPEND% jad-api.jin10.com, common-open-api.jin10.com, search-open-api.jin10.com, cdn.jin10.com, *.z3c.jin10.com
+
