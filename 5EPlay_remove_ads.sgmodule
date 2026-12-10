@@ -14,3 +14,4 @@ http-response-jq (?i)^https:\/\/ya-api-app\.5eplay\.com\/v\d\/search\/config$ 'd
 
 [MITM]
 hostname = %APPEND% app.5eplay.com, ya-api-app.5eplay.com
+
