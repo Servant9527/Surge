@@ -20,3 +20,4 @@ http-response-jq (?i)^https:\/\/dj\.palmestore\.com\/zybk\/api\/search\/index\? 
 
 [MITM]
 hostname = %APPEND% dj.palmestore.com
+
