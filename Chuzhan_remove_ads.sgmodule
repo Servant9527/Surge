@@ -18,3 +18,4 @@ http-response-jq (?i)^https:\/\/app\.huashi6\.com\/app\/common\/themeConfig$ ".d
 
 [MITM]
 hostname = %APPEND% app.huashi6.com
+
