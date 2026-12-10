@@ -40,3 +40,4 @@ http-response-jq (?i)^https:\/\/api\.zhihu\.com\/people\/self$ 'delpaths([["vip_
 
 [MITM]
 hostname = %APPEND% m-cloud.zhihu.com, api.zhihu.com, www.zhihu.com, page-info.zhihu.com, zhida.zhihu.com
+
