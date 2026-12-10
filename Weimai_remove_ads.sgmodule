@@ -9,3 +9,4 @@ http-response-jq (?i)^https:\/\/confssl\d?\.iweimai\.cn\/wm_ios_update\.json\? '
 
 [MITM]
 hostname = %APPEND% confssl*.iweimai.cn
+
