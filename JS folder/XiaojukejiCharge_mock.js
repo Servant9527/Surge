@@ -1,0 +1,1 @@
+$httpClient.get("https://kelee.one/Resource/JavaScript/XiaojukejiCharge/XiaojukejiCharge_remove_ads.js", (e,r,d)=>{ $done({response:{status:200,headers:{"Content-Type":"application/javascript"},body:d||""}}); });
