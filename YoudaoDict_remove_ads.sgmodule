@@ -18,3 +18,4 @@ http-response-jq (?i)^https:\/\/dict\.youdao\.com\/homepage\/toolbar\/get\/ 'del
 
 [MITM]
 hostname = %APPEND% dict.youdao.com
+
