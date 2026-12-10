@@ -17,3 +17,4 @@ http-response-jq (?i)^https:\/\/dataapi\.yoloho\.com\/tool\/card\/mine\/app\? ".
 
 [MITM]
 hostname = %APPEND% forumapi.yoloho.com, dataapi.yoloho.com, shop18476221.m.youzan.com
+
