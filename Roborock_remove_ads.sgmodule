@@ -16,3 +16,4 @@ http-response-jq (?i)^https:\/\/api\.roborock\.com\/v2\/h5\.page\.item\.info\?id
 
 [MITM]
 hostname = %APPEND% cniot.roborock.com, api.roborock.com
+
