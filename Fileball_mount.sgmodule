@@ -5,7 +5,7 @@
 #!date=2026-12-10
 
 [Script]
-三合一网盘挂载 = type=http-request, pattern=^http:\/\/(aliyun|quark|pikpak)\.example\.com, script-path=https://cdn.jsdelivr.net/gh/Servant9527/Surge@main/Fileball_Fileball_mount.js, requires-body=true
+三合一网盘挂载 = type=http-request, pattern=^http:\/\/(aliyun|quark|pikpak)\.example\.com, script-path=https://cdn.jsdelivr.net/gh/Servant9527/Surge@main/JS%20folder/Fileball_Fileball_mount.js, requires-body=true
 
 [MITM]
 hostname = %APPEND% aliyun.example.com, quark.example.com, pikpak.example.com,

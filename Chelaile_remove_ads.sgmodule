@@ -12,7 +12,7 @@ DOMAIN, ad.chelaile.net.cn, REJECT
 (?i)^https:\/\/image3\.chelaile\.net\.cn\/hw6u6LYY\.png$ - reject
 
 [Script]
-清洗配置 = type=http-response, pattern=^https:\/\/api\.chelaile\.net\.cn\/bus-side\/appToggle\/getStatus\?, script-path=https://cdn.jsdelivr.net/gh/Servant9527/Surge@main/Chelaile_Chelaile_remove_ads.js, requires-body=true
+清洗配置 = type=http-response, pattern=^https:\/\/api\.chelaile\.net\.cn\/bus-side\/appToggle\/getStatus\?, script-path=https://cdn.jsdelivr.net/gh/Servant9527/Surge@main/JS%20folder/Chelaile_Chelaile_remove_ads.js, requires-body=true
 
 [MITM]
 hostname = %APPEND% api.chelaile.net.cn, web.chelaile.net.cn, cdn.web.chelaile.net.cn, image3.chelaile.net.cn
