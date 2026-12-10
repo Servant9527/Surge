@@ -9,3 +9,4 @@ http-response-jq (?i)^https?:\/\/m\.pvp\.xoyo\.com\/conf\/server-mapping$ 'delpa
 
 [MITM]
 hostname = %APPEND% m.pvp.xoyo.com
+
