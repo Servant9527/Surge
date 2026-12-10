@@ -14,3 +14,4 @@ http-response-jq (?i)^https:\/\/cn\.iot\.dreame\.tech:13267\/dreame-system\/drea
 
 [MITM]
 hostname = %APPEND% cn-mall.dreame.tech, cn-wxmall.dreame.tech, cn.iot.dreame.tech
+
