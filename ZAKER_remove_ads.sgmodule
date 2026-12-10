@@ -16,3 +16,4 @@ http-response-jq (?i)^https:\/\/iphone\.myzaker\.com\/zaker\/car_tab\/index\.php
 
 [MITM]
 hostname = %APPEND% iphone.myzaker.com, ggs.myzaker.com
+
