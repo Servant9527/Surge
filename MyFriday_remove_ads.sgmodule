@@ -8,3 +8,4 @@
 DOMAIN, ad.myfriday.cn, REJECT
 IP-CIDR, 182.92.244.70/32, REJECT, no-resolve
 
+
