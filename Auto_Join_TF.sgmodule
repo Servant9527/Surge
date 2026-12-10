@@ -1,7 +1,7 @@
 #!name=自动加入TestFlight
 #!desc=自动监控TestFlight名额，一旦有新的名额即刻加入。（2026-12-10 更新）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/TestFlight.png
-#!category=定时任务
+#!category=工具
 #!date=2026-12-10
 #!arguments=CaptureAccountToken:"#",RunTask:"#",RunMonitor:"#",TaskCron:"\"0 0/2 * * * ?\"",TaskMonitor:"\"0 * * * * ?\""
 #!arguments-desc=CaptureAccountToken: 捕获账号令牌\n此开关控制插件是否捕获账户令牌\n可选值: false, true\n\nRunTask: 自动加入TF\n此开关控制是否启动定时任务\n可选值: "false", "true"\n\nRunMonitor: 监控TF位置\n此开关控制是否启动定时任务\n可选值: "true", "false"\n\nTaskCron: 加入TF定时参数\n这里需要输入符合CRON表达式的参数\n可选值: "0 0/2 * * * ?"\n\nTaskMonitor: 监控TF定时参数\n这里需要输入符合CRON表达式的参数\n可选值: "0 * * * * ?"

@@ -1,7 +1,7 @@
 #!name=1.1.1.1配置管理
 #!desc=提取1.1.1.1应用的配置并生成Loon可用的节点配置，点击下面署名前往配置1.1.1.1的BoxJs配置。（2026-12-10 更新）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/1.1.1.1.png
-#!category=配置管理
+#!category=工具
 #!date=2026-12-10
 
 [Script]
