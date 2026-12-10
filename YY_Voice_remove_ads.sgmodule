@@ -22,3 +22,4 @@ http-response-jq (?i)^https:\/\/personal-center\.yy\.com\/personalCenter\/list\?
 
 [MITM]
 hostname = %APPEND% yyapp-act-entrance.yy.com, yyapp-fastnet.yy.com, personal-center.yy.com, tab.yy.com, data.3g.yy.com, yyapp-idx.yy.com
+
