@@ -26,10 +26,13 @@ function fetchUrl(url, cb) {
 
 const FLAGS = {
   "RN-LA01": "🇺🇸", "RN-LA02": "🇺🇸", "GCP-OR": "🇺🇸",
-  "SG01": "🇸🇬", "SG02": "🇸🇬", "SG03": "🇸🇬",
+  "SG01": "🇸🇬", "SG02": "🇸🇬", "SG03": "🇸🇬", "TYO01": "🇯🇵", "TYO02": "🇯🇵", "TYO03": "🇯🇵", "TYO04": "🇯🇵", "FRA01": "🇩🇪", "FRA02": "🇩🇪", "FRA03": "🇩🇪", "SJC01": "🇺🇸", "SJC02": "🇺🇸",
 };
+function displayName(name) {
+  return name.startsWith("CN") ? "BJ" + name.slice(2) : name;
+}
 function flagFor(name) {
-  if (name.startsWith("CN")) return "🇨🇳";
+  if (name.startsWith("BJ") || name.startsWith("CN")) return "🇨🇳";
   return FLAGS[name] || "";
 }
 
@@ -42,7 +45,7 @@ function render(data) {
     let cn = { total: 0, rx: 0, tx: 0, off: 0 };
     let sg = { total: 0, rx: 0, tx: 0, off: 0 };
     for (const m of j.machines) {
-      const g = m.name.startsWith("CN") ? cn : (m.name.startsWith("SG") ? sg : null);
+      const g = (m.name.startsWith("BJ") || m.name.startsWith("CN")) ? cn : (m.name.startsWith("SG") ? sg : null);
       if (!g) continue;
       if (m.status !== "ok") { g.off++; continue; }
       g.rx += m.rx_gb; g.tx += m.tx_gb; g.total += m.rx_gb + m.tx_gb;
@@ -52,12 +55,12 @@ function render(data) {
     lines.push("");
     for (const m of j.machines) {
       if (m.status !== "ok") {
-        lines.push(flagFor(m.name) + " " + padRight(m.name + ":", 9) + "离线");
+        lines.push(flagFor(m.name) + " " + padRight(displayName(m.name) + ":", 9) + "离线");
         continue;
       }
       // 名称固定8字符+冒号
       const total = (m.rx_gb + m.tx_gb).toFixed(1);
-      let line = flagFor(m.name) + " " + padRight(m.name + ":", 9);
+      let line = flagFor(m.name) + " " + padRight(displayName(m.name) + ":", 9);
       // 下行/上行固定宽度，右对齐数字
       line += padLeft(total + "G", 8);
       line += "↓" + padLeft(m.rx_gb + "G", 7);
