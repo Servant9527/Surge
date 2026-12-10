@@ -23,3 +23,4 @@ http-response-jq (?i)^https:\/\/patientgate\.91160\.com\/cube\/v1\/unit_page\/pa
 
 [MITM]
 hostname = %APPEND% patientgate.91160.com, soapi.91160.com, snsapi.91160.com, msglb.91160.com, patientappapi.91160.com
+
