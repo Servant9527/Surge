@@ -5,8 +5,8 @@
 #!date=2026-12-10
 
 [Script]
-App Store API = type=http-request, pattern=^https:\/\/apple-api\.com, script-path=https://kelee.one/Resource/JavaScript/IPATool/AppStoreAPI.js, requires-body=true
-安装器 = type=http-request, pattern=^https:\/\/xiaobai\.app, script-path=https://kelee.one/Resource/JavaScript/IPATool/Installer.js
+App Store API = type=http-request, pattern=^https:\/\/apple-api\.com, script-path=https://cdn.jsdelivr.net/gh/Servant9527/Surge@main/IPATool_AppStoreAPI.js, requires-body=true
+安装器 = type=http-request, pattern=^https:\/\/xiaobai\.app, script-path=https://cdn.jsdelivr.net/gh/Servant9527/Surge@main/IPATool_Installer.js
 
 [MITM]
 hostname = %APPEND% apple-api.com, xiaobai.app
