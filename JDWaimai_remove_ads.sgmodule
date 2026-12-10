@@ -16,3 +16,4 @@ http-response-jq (?i)^https:\/\/api\.m\.jd\.com\/client\.action$ ".data.tabList 
 
 [MITM]
 hostname = %APPEND% color.jddj.com, api.m.jd.com
+
