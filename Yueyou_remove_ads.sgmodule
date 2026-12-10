@@ -12,3 +12,4 @@ http-response-jq (?i)^https:\/\/goway\.reader\.yueyouxs\.com\/assemble\/app\/bas
 
 [MITM]
 hostname = %APPEND% goway.reader.yueyouxs.com
+
