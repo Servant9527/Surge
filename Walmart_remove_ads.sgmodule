@@ -14,3 +14,4 @@ http-response-jq (?i)^https:\/\/api-hyper\.walmartmobile\.cn\/cms-web\/frontapi\
 
 [MITM]
 hostname = %APPEND% api-hyper.walmartmobile.cn
+
