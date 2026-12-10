@@ -40,3 +40,4 @@ http-response-jq (?i)^https?:\/\/iface2\.iqiyi\.com\/aggregate\/3\.0\/getMyMenus
 
 [MITM]
 hostname = %APPEND% -i.vip.iqiyi.com, *.iqiyi.com
+
