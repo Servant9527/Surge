@@ -12,3 +12,4 @@ http-response-jq (?i)^https:\/\/api\.wakeup\.fun\/wakeup\/user\/mine$ 'delpaths(
 
 [MITM]
 hostname = %APPEND% api.wakeup.fun
+
