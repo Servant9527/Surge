@@ -11,3 +11,4 @@
 
 [MITM]
 hostname = %APPEND% cn-app.narwaltech.com, store.narwal.com
+
