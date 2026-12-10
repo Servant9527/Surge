@@ -22,3 +22,4 @@ http-response-jq (?i)^https:\/\/acs-m\.freshippo\.com\/gw\/(mtop\.wdk\.lbs\.loca
 
 [MITM]
 hostname = %APPEND% acs-m.freshippo.com
+
