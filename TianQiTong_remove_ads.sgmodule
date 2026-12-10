@@ -16,3 +16,4 @@ http-response-jq (?i)^https:\/\/tqt\.weibo\.cn\/master\/nav\/tab\? "map(.tabs|=m
 
 [MITM]
 hostname = %APPEND% forecast.sina.cn, tqt.weibo.cn
+
