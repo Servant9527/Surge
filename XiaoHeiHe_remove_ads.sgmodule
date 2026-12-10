@@ -12,3 +12,4 @@ http-response-jq (?i)^https:\/\/api\.xiaoheihe\.cn\/bbs\/app\/feeds\/news ".resu
 
 [MITM]
 hostname = %APPEND% api.xiaoheihe.cn
+
