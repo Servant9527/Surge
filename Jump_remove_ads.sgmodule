@@ -19,3 +19,4 @@ http-response-jq (?i)^https:?\/\/switch.jumpvg.com\/jump\/recommend\/ad_conf$ ".
 
 [MITM]
 hostname = %APPEND% switch.jumpvg.com
+
