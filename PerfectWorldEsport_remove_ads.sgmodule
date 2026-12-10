@@ -12,3 +12,4 @@ http-response-jq (?i)^https:\/\/api\.wmpvp\.com\/api\/v1\/config\/promote$ 'delp
 
 [MITM]
 hostname = %APPEND% api.wmpvp.com, appactivity.wmpvp.com
+
