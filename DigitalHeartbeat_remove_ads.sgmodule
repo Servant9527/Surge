@@ -17,3 +17,4 @@ http-response-jq (?i)^https:\/\/api-changzheng\.chinaath\.com\/changzheng-race-p
 
 [MITM]
 hostname = %APPEND% api-changzheng.chinaath.com
+
