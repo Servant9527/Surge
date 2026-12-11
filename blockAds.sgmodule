@@ -8,9 +8,9 @@
 #!tg-channel=https://t.me/inaisi
 #!tag=去广告, fmz200, 奶思
 #!system=ios
-#!date=2026-12-10
+#!date=2026-12-11
 #!remark=下方的所有规则都标注了对应的hostname，可能存在错误或者遗漏，欢迎反馈。对于无法/可选MITM的hostname都特别做了“如开启可自行添加主机名”提示，如果提示后面没有标注主机名则包含所有主机名，否则只包含提示语后面的主机名。
-#!arguments=12306_enable:true
+#!arguments=12306_enable:true,MY:"#",DT:"#",FX:"#",per_filter_video_thread:"\"true\"",logLevel:"off",sponsorBlock:"",屏蔽上传按钮:true,屏蔽选段按钮:true,屏蔽Shorts按钮:true,字幕翻译语言:off,启用调试模式:false
 
 
 # >>>>>>>>>>>>>>> 🟣 <<<<<<<<<<<<<<
@@ -9035,9 +9035,6 @@ soul_ads = type=http-response, pattern=^https?:\/\/gateway-mobile-gray\.soulapp\
 
 soul_ads = type=http-response, pattern=^https?:\/\/47\.110\.187\.87\/winterfell\/v2\/getIpByDomain, script-path=https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/soul/soul_ads.js, requires-body=true, timeout=60
 
-# > Spotify
-# hostname = *-spclient.spotify.com, spclient.wg.spotify.com
-Protobuf = type=http-response, pattern=^https:\/\/(?:\w+-spclient|spclient\.wg)\.spotify\.com(?::443)?\/(?:bootstrap|user-customization-service), script-path=https://raw.githubusercontent.com/001ProMax/Surge/refs/heads/main/Script/Spotify.Crack.Dev.js, requires-body=true, binary-body-mode=true, timeout=3, argument="[{{{tab}}},{{{useractivity}}}]"
 
 
 # >>>>>>>>>>>>>>> ✅ T ✅ <<<<<<<<<<<<<<

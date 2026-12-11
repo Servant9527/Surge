@@ -1,8 +1,8 @@
 #!name=[顶部]HTTPDNS拦截器
-#!desc=此插件是所有去广告插件的依赖，拦截常见的HTTPDNS服务，以确保这些请求都能够在Loon的DNS框架下工作。（2026-12-10 更新）
+#!desc=此插件是所有去广告插件的依赖，拦截常见的HTTPDNS服务，以确保这些请求都能够在Loon的DNS框架下工作。（2026-12-11 更新）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/Other_icon/120px/HTTPDNS.png
 #!category=顶部
-#!date=2026-12-10
+#!date=2026-12-11
 
 [Rule]
 DOMAIN-KEYWORD, httpdns, REJECT
@@ -179,4 +179,4 @@ DOMAIN, httpdns.zybang.com, REJECT
 (?i)^https:\/\/gslbali\.ximalaya\.com\/linkeye-cloud\/httpdns\/ - reject
 
 [MITM]
-hostname = %APPEND% appconf.mail.163.com, msglb.91160.com, ucdc2-upaas.uc.cn, gw-cn.jiaoliuqu.com
+hostname = %APPEND% appconf.mail.163.com, msglb.91160.com, ucdc2-upaas.uc.cn, gw-cn.jiaoliuqu.com, cdn.wup.huya.com
