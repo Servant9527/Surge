@@ -21,6 +21,14 @@ http-response-jq (?i)^https?:\/\/tieba\.baidu\.com\/c\/f\/frs\/frsBottom\? 'delp
 http-response-jq (?i)^https?:\/\/tiebac\.baidu\.com\/c\/f\/frs\/frsBottom$ 'delpaths([["card_activity"]])'
 http-response-jq (?i)^https?:\/\/tiebac\.baidu\.com\/c\/f\/sidebar\/home$ 'delpaths([["game_center"], ["tools"], ["task_list"], ["vip_banner"]])'
 
+http-response-jq (?i)^https?:\/\/(tiebac|c\.tieba)\.baidu\.com\/c\/f\/ad\/getSplashAd 'if .error_code == 0 then .error_code = 2230209 | .data = null else . end'
+http-response-jq (?i)^https?:\/\/(tiebac|c\.tieba)\.baidu\.com\/tiebaads\/commonbatch 'if .error_code == 0 then .res.ad = [] else . end'
+http-response-jq (?i)^https?:\/\/(tiebac|c\.tieba)\.baidu\.com\/c\/f\/frs\/page '.live_fuse_forum = [] | (if .activityhead?.is_ad then .activityhead = {} else . end) | (if .thread_list then .thread_list |= map(select(.ala_info | not)) else . end) | (if .forum?.banner_list?.app then .forum.banner_list.app |= map(if .goods_info then .goods_info = [] else . end) else . end)'
+http-response-jq (?i)^https?:\/\/(tiebac|c\.tieba)\.baidu\.com\/c\/f\/frs\/threadlist '(if .banner_list?.app then .banner_list.app |= map(if .goods_info then .goods_info = [] else . end) else . end)'
+http-response-jq (?i)^https?:\/\/(tiebac|c\.tieba)\.baidu\.com\/c\/f\/pb\/(pic)?page '(if .recom_ala_info?.live_id then .recom_ala_info = null else . end) | (if .post_list then .post_list |= map(if .outer_item then .outer_item = null else . end) else . end) | (if .banner_list?.app then .banner_list.app |= map(if .goods_info then .goods_info = [] else . end) else . end) | (if .banner_list?.pb_banner_ad?.goods_info then .banner_list.pb_banner_ad.goods_info = [] else . end)'
+http-response-jq (?i)^https?:\/\/(tiebac|c\.tieba)\.baidu\.com\/c\/f\/excellent\/personalized '(if .banner_list?.app then .banner_list.app |= map(if .goods_info then .goods_info = [] else . end) else . end) | (if .thread_list then .thread_list |= map(select(.ala_info | not)) else . end) | (if .live_answer then .live_answer = null else . end)'
+http-response-jq (?i)^https?:\/\/(tiebac|c\.tieba)\.baidu\.com\/c\/f\/frs\/generalTabList '(if .app_list then .app_list |= map(if .goods_info then .goods_info = [] else . end) else . end)'
+
 [Map Local]
 (?i)^https?:\/\/tiebac\.baidu\.com\/c\/f\/forum\/getInterestClassList$ data-type=text data="{}" status-code=200 header="Content-Type:application/json"
 (?i)^https?:\/\/tiebac\.baidu\.com\/c\/f\/search\/discover$ data-type=text data="{}" status-code=200 header="Content-Type:application/json"
@@ -28,8 +36,11 @@ http-response-jq (?i)^https?:\/\/tiebac\.baidu\.com\/c\/f\/sidebar\/home$ 'delpa
 (?i)^https:\/\/tieba\.baidu\.com\/c\/f\/forum\/getForumAlbum$ data-type=text data="{}" status-code=200 header="Content-Type:application/json"
 (?i)^http:\/\/c\.tieba\.baidu\.com\/c\/f\/forum\/hotforum$ data-type=text data="{}" status-code=200 header="Content-Type:application/json"
 
+[URL Rewrite]
+^https:\/\/tieba\.baidu\.com\/c\/f\/member\/getMemberPopups$ reject-dict
+
 [Script]
 ProtoBuf处理 = type=http-response, pattern=^https?:\/\/tieba(?:c)?\.baidu\.com\/c\/(f\/excellent\/personalized|f\/frs\/page|b\/ad\/adBid|f\/ad\/getFeedAd|f\/pb\/page|f\/frs\/generalTabList)\?cmd=\d+&format=protobuf, script-path=https://cdn.jsdelivr.net/gh/Servant9527/Surge@main/JS%20folder/Tieba_tieba-proto.js, requires-body=true, binary-body-mode=true, timeout=10, argument=per_filter_video_thread={{{per_filter_video_thread}}}
 
 [MITM]
-hostname = %APPEND% tiebac.baidu.com, tieba.baidu.com
+hostname = %APPEND% tiebac.baidu.com, tieba.baidu.com, c.tieba.baidu.com
