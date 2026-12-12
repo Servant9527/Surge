@@ -1,5 +1,5 @@
 #!name=YouTube全能
-#!desc=合成模块：自动最高画质、去广告、隐藏上传/Shorts/游戏/商品橱窗/竖屏直播、解锁播放速度与精彩跳转/通勤模式、双语字幕与歌词翻译。需开启 MitM over HTTP/2 与 QUIC 回退保护，不支持 tvOS。（2026-12-12 更新）
+#!desc=合成模块：自动最高画质、去广告、隐藏上传/Shorts/游戏/商品橱窗/竖屏直播、解锁播放速度与精彩跳转/通勤模式、双语字幕与歌词翻译。需开启 MitM over HTTP/2 与 QUIC 回退保护，不支持 tvOS。（2026-12-12 15:06:38 更新）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/YouTube.png
 #!category=功能增强
 #!date=2026-12-12
