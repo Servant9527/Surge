@@ -256,7 +256,7 @@
               [30, 0],
             ]
           : [
-              [16, 4320],
+              [16, 1080],
               [26, 1],
               [30, 0],
             ],
@@ -349,7 +349,7 @@
     const stateBytes = state?.data ?? new Uint8Array();
     const abr = wireFields(stateBytes);
     if (shouldPreserveQuality(abr)) return bytes;
-    const quality = selectQuality(fields, url);
+    const quality = undefined; // default 1080 preference, no sticky lock
     const output = setQuality(stateBytes, abr, quality);
     if (!quality && output === stateBytes) return bytes;
     const chunks = [];
