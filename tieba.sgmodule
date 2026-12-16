@@ -1,8 +1,8 @@
 #!name=百度贴吧去广告
-#!desc=移除开屏广告、信息流广告和帖内广告，精简侧拉抽屉及我的页面。（2026-12-16 09:42:33 更新）
+#!desc=移除开屏广告、信息流广告和帖内广告，精简侧拉抽屉及我的页面。（2026-12-16 10:07:15 更新）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/Tieba.png
 #!category=去广告
-#!date=2026-12-16 09:42:33
+#!date=2026-12-16 10:07:15
 #!arguments=per_filter_video_thread:"\"true\""
 #!arguments-desc=per_filter_video_thread: 拦截推荐页面视频帖\n此项决定是否拦截首页推荐标签下的视频帖\n可选值: "true", "false"
 
@@ -23,10 +23,10 @@ http-response-jq (?i)^https?:\/\/tiebac\.baidu\.com\/c\/f\/sidebar\/home$ 'delpa
 
 http-response-jq (?i)^https?:\/\/(tiebac|c\.tieba)\.baidu\.com\/c\/f\/ad\/getSplashAd 'if .error_code == 0 then .error_code = 2230209 | .data = null else . end'
 http-response-jq (?i)^https?:\/\/(tiebac|c\.tieba)\.baidu\.com\/tiebaads\/commonbatch 'if .error_code == 0 then .res.ad = [] else . end'
-http-response-jq (?i)^https?:\/\/(tiebac|c\.tieba)\.baidu\.com\/c\/f\/frs\/page '.live_fuse_forum = [] | (if .activityhead?.is_ad then .activityhead = {} else . end) | (if .thread_list then .thread_list |= map(select(.ala_info | not)) else . end) | (if .forum?.banner_list?.app then .forum.banner_list.app |= map(if .goods_info then .goods_info = [] else . end) else . end)'
-http-response-jq (?i)^https?:\/\/(tiebac|c\.tieba)\.baidu\.com\/c\/f\/frs\/threadlist '(if .banner_list?.app then .banner_list.app |= map(if .goods_info then .goods_info = [] else . end) else . end)'
+http-response-jq (?i)^https?:\/\/(tiebac|c\.tieba)\.baidu\.com\/c\/f\/frs\/page '.live_fuse_forum = [] | (if .activityhead?.is_ad then .activityhead = {} else . end) | (if .thread_list then .thread_list |= map(select((.ala_info | not) and (.video_info | not) and (.is_ad | not) and (.ad_info | not) and (.goods_info | not))) else . end) | (if .forum?.banner_list?.app then .forum.banner_list.app |= map(if .goods_info then .goods_info = [] else . end) else . end)'
+http-response-jq (?i)^https?:\/\/(tiebac|c\.tieba)\.baidu\.com\/c\/f\/frs\/threadlist '(if .thread_list then .thread_list |= map(select((.ala_info | not) and (.video_info | not) and (.is_ad | not) and (.ad_info | not))) else . end) | (if .banner_list?.app then .banner_list.app |= map(if .goods_info then .goods_info = [] else . end) else . end)'
 http-response-jq (?i)^https?:\/\/(tiebac|c\.tieba)\.baidu\.com\/c\/f\/pb\/(pic)?page '(if .recom_ala_info?.live_id then .recom_ala_info = null else . end) | (if .post_list then .post_list |= map(if .outer_item then .outer_item = null else . end) else . end) | (if .banner_list?.app then .banner_list.app |= map(if .goods_info then .goods_info = [] else . end) else . end) | (if .banner_list?.pb_banner_ad?.goods_info then .banner_list.pb_banner_ad.goods_info = [] else . end)'
-http-response-jq (?i)^https?:\/\/(tiebac|c\.tieba)\.baidu\.com\/c\/f\/excellent\/personalized '(if .banner_list?.app then .banner_list.app |= map(if .goods_info then .goods_info = [] else . end) else . end) | (if .thread_list then .thread_list |= map(select(.ala_info | not)) else . end) | (if .live_answer then .live_answer = null else . end)'
+http-response-jq (?i)^https?:\/\/(tiebac|c\.tieba)\.baidu\.com\/c\/f\/excellent\/personalized '(if .banner_list?.app then .banner_list.app |= map(if .goods_info then .goods_info = [] else . end) else . end) | (if .thread_list then .thread_list |= map(select((.ala_info | not) and (.video_info | not) and (.is_ad | not) and (.ad_info | not) and (.goods_info | not))) else . end) | (if .live_answer then .live_answer = null else . end)'
 http-response-jq (?i)^https?:\/\/(tiebac|c\.tieba)\.baidu\.com\/c\/f\/frs\/generalTabList '(if .app_list then .app_list |= map(if .goods_info then .goods_info = [] else . end) else . end)'
 
 [Map Local]
