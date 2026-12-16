@@ -26,7 +26,7 @@ function fetchUrl(url, cb) {
 
 const FLAGS = {
   "RN-LA01": "🇺🇸", "RN-LA02": "🇺🇸", "GCP-OR": "🇺🇸",
-  "SG01": "🇸🇬", "SG02": "🇸🇬", "SG03": "🇸🇬", "TYO01": "🇯🇵", "TYO02": "🇯🇵", "TYO03": "🇯🇵", "TYO04": "🇯🇵", "FRA01": "🇩🇪", "FRA02": "🇩🇪", "FRA03": "🇩🇪", "SJC01": "🇺🇸", "SJC02": "🇺🇸",
+  "SG01": "🇸🇬", "SG02": "🇸🇬", "SG03": "🇸🇬", "TYO01": "🇯🇵", "TYO02": "🇯🇵", "TYO03": "🇯🇵", "TYO04": "🇯🇵", "FRA01": "🇩🇪", "FRA02": "🇩🇪", "FRA03": "🇩🇪", "SJC01": "🇺🇸", "SJC02": "🇺🇸", "JNB01": "🇿🇦", "JNB02": "🇿🇦",
 };
 function displayName(name) {
   return name.startsWith("CN") ? "BJ" + name.slice(2) : name;
