@@ -1,8 +1,8 @@
 #!name=波点音乐去广告
-#!desc=精简应用配置，禁用P2P传输。移除开屏广告、横幅推广、悬浮广告、歌曲广告、商城入口、搜索推广、评论区推广、试听语音提醒。（2026-12-16 10:15:03 更新）
+#!desc=精简应用配置，禁用P2P传输。移除开屏广告、横幅推广、悬浮广告、歌曲广告、商城入口、搜索推广、评论区推广、试听语音提醒。（2026-12-16 11:01:30 更新）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/BodianMusic.png
 #!category=去广告
-#!date=2026-12-16 10:15:03
+#!date=2026-12-16 11:01:30
 
 [Body Rewrite]
 http-response-jq (?i)^https:\/\/bd-api\.kuwo\.cn\/api\/service\/conf\/all\? 'delpaths([["data","groupSign","adStartAppDialog"],["data","groupSign","adGuideTest"],["data","groupSign","playTips"],["data","groupSign","adExitChange"],["data","conf","adGuidePopCount"],["data","conf","adDownListOpen"]])'
@@ -29,5 +29,5 @@ http-response-jq (?i)^https:\/\/bd-api\.kuwo\.cn\/api\/comments\/v3\/topInfo\? '
 (?i)^https:\/\/bd-api\.kuwo\.cn\/api\/pay\/h5\/common\/popup\? data-type=text data="{}" status-code=200 header="Content-Type:application/json"
 
 [MITM]
-hostname = %APPEND% bd-api.kuwo.cn
+hostname = %APPEND% bd-api.kuwo.cn, ab-bodian.kuwo.cn
 

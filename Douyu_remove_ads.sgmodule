@@ -1,15 +1,14 @@
 #!name=斗鱼去广告
-#!desc=移除开屏、首页视频流、首页轮播图广告，移除直播间悬浮窗。（2026-12-16 10:15:03 更新）
+#!desc=移除开屏、首页视频流、首页轮播图广告，移除直播间悬浮窗。（2026-12-16 11:01:25 更新）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/Douyu.png
 #!category=去广告
-#!date=2026-12-16 10:15:03
+#!date=2026-12-16 11:01:25
 
 [Rule]
 URL-REGEX, "^http:\/\/linkmicschedule\.douyucdn\.cn\/im_schedule\/im_gate_list", REJECT
 AND, ((DEST-PORT, 18000), (PROTOCOL, STUN)), REJECT
 DOMAIN, stun1.douyucdn.cn, REJECT
 DOMAIN, stun1.qvb.qcloud.com, REJECT
-^(http:\/\/)((25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.){3}(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\/(hlsh5p1\.douyucdn2\.cn)(.*) 307 $1$5$6
 
 [Body Rewrite]
 http-response-jq (?i)^https:\/\/apiv2\.douyucdn\.cn\/japi\/entrance\/roomRes\/nc\/m\/list 'delpaths([["data","pendant_a"],["data","entrance_d"]])'
@@ -23,3 +22,6 @@ http-response-jq (?i)^https:\/\/venus\.douyucdn\.cn\/venus\/config\/static\/upda
 
 [MITM]
 hostname = %APPEND% rtbapi.douyucdn.cn, apiv2.douyucdn.cn, venus.douyucdn.cn
+
+[URL Rewrite]
+^(http:\/\/)((25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.){3}(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\/(hlsh5p1\.douyucdn2\.cn)(.*) 307 $1$5$6
