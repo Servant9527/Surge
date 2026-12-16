@@ -1459,7 +1459,7 @@ amap9=type=http-response,pattern=^https?:\/\/.*\.amap\.com\/ws\/faas\/amap-navig
 
 ahfs=type=http-response,pattern=^https?:\/\/.*(xbwpys|ahhhhfs)\.com\/($|[0-9a-zA-Z_/]+\/$),requires-body=1,script-path=https://raw.githubusercontent.com/Servant9527/Surge/main/JS%20folder/ahfs.js
 
-tieba-proto=type=http-response,pattern=^https?:\/\/(tiebac|c\.tieba)\.baidu\.com\/c\/(b\/ad\/adBid|f\/(frs\/(page|threadlist|generalTabList)|ad\/getFeedAd|pb\/page|excellent\/personalized))\?cmd,requires-body=1,script-path=https://raw.githubusercontent.com/Servant9527/Surge/main/JS%20folder/tieba-proto.js,binary-body-mode=true,max-size=-1,requires-body=true
+tieba-proto=type=http-response,pattern=^https?:\/\/(tiebac|c\.tieba)\.baidu\.com\/c\/(b\/ad\/adBid|f\/(frs\/(page|threadlist|generalTabList)|ad\/getFeedAd|pb\/page|excellent\/personalized))\?cmd,script-path=https://cdn.jsdelivr.net/gh/Servant9527/Surge@main/JS%20folder/Tieba_tieba-proto.js,binary-body-mode=true,max-size=-1,requires-body=true
 
 tieba-json=type=http-response,pattern=^https?:\/\/(tiebac|c\.tieba)\.baidu\.com\/(c\/(s\/sync|f\/(ad\/getSplashAd|frs\/(page|threadlist|generalTabList)|pb\/(pic)?page|excellent\/personalized))$|tiebaads\/commonbatch\?),requires-body=1,script-path=https://raw.githubusercontent.com/Servant9527/Surge/main/JS%20folder/tieba-json.js
 
@@ -1611,7 +1611,7 @@ amdc=type=http-response,pattern=^http:\/\/amdc\.m\.taobao\.com,requires-body=1,s
 
 amdc2=type=http-response,pattern=^http:\/\/[a-zA-Z0-9_-]+(\.[a-zA-Z0-9_-]+){1,4}(:\d+)?\/amdc\/mobileDispatch,requires-body=1,script-path=https://raw.githubusercontent.com/Servant9527/Surge/main/JS%20folder/amdc.js
 
-tieba-proto2=type=http-response,pattern=^http(s:\/\/tiebac|:\/\/c\.tieba)\.baidu\.com\/c\/(b\/ad\/adBid|f\/(frs\/(page|threadlist|generalTabList)|ad\/getFeedAd|pb\/page|excellent\/personalized))\?cmd,requires-body=1,script-path=https://raw.githubusercontent.com/Servant9527/Surge/main/JS%20folder/tieba-proto.js,binary-body-mode=true,max-size=-1,requires-body=true
+tieba-proto2=type=http-response,pattern=^http(s:\/\/tiebac|:\/\/c\.tieba)\.baidu\.com\/c\/(b\/ad\/adBid|f\/(frs\/(page|threadlist|generalTabList)|ad\/getFeedAd|pb\/page|excellent\/personalized))\?cmd,script-path=https://cdn.jsdelivr.net/gh/Servant9527/Surge@main/JS%20folder/Tieba_tieba-proto.js,binary-body-mode=true,max-size=-1,requires-body=true
 
 tieba-json2=type=http-response,pattern=^http(s:\/\/tiebac|:\/\/c\.tieba)\.baidu\.com\/(c\/(s\/sync|f\/(ad\/getSplashAd|frs\/(page|threadlist|generalTabList)|pb\/(pic)?page|excellent\/personalized))$|tiebaads\/commonbatch\?),requires-body=1,script-path=https://raw.githubusercontent.com/Servant9527/Surge/main/JS%20folder/tieba-json.js
 
