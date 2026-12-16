@@ -8,7 +8,7 @@
 #!tg-channel=https://t.me/inaisi
 #!tag=去广告, fmz200, 奶思
 #!system=ios
-#!date=2026-12-16 09:48:23
+#!date=2026-12-16 10:15:03
 #!remark=下方的所有规则都标注了对应的hostname，可能存在错误或者遗漏，欢迎反馈。对于无法/可选MITM的hostname都特别做了“如开启可自行添加主机名”提示，如果提示后面没有标注主机名则包含所有主机名，否则只包含提示语后面的主机名。
 #!arguments=12306_enable:true,MY:"#",DT:"#",FX:"#",per_filter_video_thread:"\"true\"",logLevel:"off",sponsorBlock:"",屏蔽上传按钮:true,屏蔽选段按钮:true,屏蔽Shorts按钮:true,字幕翻译语言:off,启用调试模式:false
 
@@ -5540,11 +5540,11 @@ http-response ^https?:\/\/beta-api\.crunchyroll\.com\/cms offset_ms":\d+ offset_
 
 # > 大师兄
 # hostname = sdk.alibaba.com.ailbaba.me, adservice.sigmob.cn
-http-response ^https?:\/\/adservice\.sigmob\.cn\/extconfig false true
+http-response-jq ^https?:\/\/adservice\.sigmob\.cn\/extconfig 'delpaths([["false"],["true"]])'
 
 # > 叮咚买菜
 # hostname = maicai.api.ddxq.mobi, gw.api.ddxq.mobi, user.api.ddxq.mobi
-http-response ^https?:\/\/maicai\.api\.ddxq\.mobi\/homeApi\/newDetails suspension fmz200
+http-response-jq ^https?:\/\/maicai\.api\.ddxq\.mobi\/homeApi\/newDetails 'delpaths([["suspension"],["fmz200"]])'
 
 
 # >>>>>>>>>>>>>>> ✅ E ✅ <<<<<<<<<<<<<<
@@ -5554,7 +5554,7 @@ http-response ^https?:\/\/maicai\.api\.ddxq\.mobi\/homeApi\/newDetails suspensio
 
 # > 飞客茶馆
 # hostname = api.flydigi.com
-http-response ^https?:\/\/47\.100\.65\.202\/api\/mobile\/index\.php\?version=\d&mobile=yes&module=basicdata&type=forumlist adv fmz200
+http-response-jq ^https?:\/\/47\.100\.65\.202\/api\/mobile\/index\.php\?version=\d&mobile=yes&module=basicdata&type=forumlist 'delpaths([["adv"],["fmz200"]])'
 
 
 # >>>>>>>>>>>>>>> ✅ G ✅ <<<<<<<<<<<<<<
@@ -5567,20 +5567,20 @@ http-response ^https?:\/\/47\.100\.65\.202\/api\/mobile\/index\.php\?version=\d&
 
 # > i3
 # hostname = www.i3zh.com
-http-response ^https?:\/\/www\.i3zh\.com cm-pop-up-banners fmz200
+http-response-jq ^https?:\/\/www\.i3zh\.com 'delpaths([["cm-pop-up-banners"],["fmz200"]])'
 
 
 # >>>>>>>>>>>>>>> ✅ J ✅ <<<<<<<<<<<<<<
 
 # > 建行生活
 # hostname = yunbusiness.ccb.com, g.alicdn.com, waimai-guide.ele.me
-http-response ^https?:\/\/yunbusiness\.ccb\.com\/basic_service\/txCtrl\? "TAG_AD_INFO" "fmz200"
-http-response ^https?:\/\/waimai-guide\.ele\.me\/\w+\/mtop\.venus\.shopresourceservice\.getshopresource posterList fmz200
+http-response-jq ^https?:\/\/yunbusiness\.ccb\.com\/basic_service\/txCtrl\? 'delpaths([["TAG_AD_INFO"],["fmz200"]])'
+http-response-jq ^https?:\/\/waimai-guide\.ele\.me\/\w+\/mtop\.venus\.shopresourceservice\.getshopresource 'delpaths([["posterList"],["fmz200"]])'
 
 # > 京喜
 # hostname = api.m.jd.com
-http-response ^https?:\/\/api\.m\.jd\.com\/client\.action\?functionId=lite_advertising jdLiteAdvertisingVO fmz200
-http-response ^https?:\/\/api\.m\.jd\.com\/client\.action\?functionId=lite_SmartPush pushData fmz200
+http-response-jq ^https?:\/\/api\.m\.jd\.com\/client\.action\?functionId=lite_advertising 'delpaths([["jdLiteAdvertisingVO"],["fmz200"]])'
+http-response-jq ^https?:\/\/api\.m\.jd\.com\/client\.action\?functionId=lite_SmartPush 'delpaths([["pushData"],["fmz200"]])'
 
 
 # >>>>>>>>>>>>>>> ✅ K ✅ <<<<<<<<<<<<<<
@@ -5669,7 +5669,7 @@ http-response ^https?:\/\/m\.lkcoffee\.com\/capi\/resource\/m\/growUp\/main "pop
 
 # > RARBG
 # hostname = dyncdn.me
-http-response ^https?:\/\/dyncdn\.me\/static\/\d{0,2}\/js\/showads\.js$ true false
+http-response-jq ^https?:\/\/dyncdn\.me\/static\/\d{0,2}\/js\/showads\.js$ 'delpaths([["true"],["false"]])'
 
 
 # >>>>>>>>>>>>>>> ✅ S ✅ <<<<<<<<<<<<<<
@@ -5683,11 +5683,11 @@ http-response-jq ^https://www\.tailgdd\.com/v8/smart/app/config/get$ 'if (getpat
 
 # > 天府市民云
 # hostname = tfsmy.chengdu.gov.cn, tft-app.cdtft.cn
-http-response ^https?:\/\/tft-app\.cdtft\.cn\/gateway-customer\/tftapp\/tft-ams\/api\/appAd officialAdvertResultVo fmz200
+http-response-jq ^https?:\/\/tft-app\.cdtft\.cn\/gateway-customer\/tftapp\/tft-ams\/api\/appAd 'delpaths([["officialAdvertResultVo"],["fmz200"]])'
 
 # > 天府银行小程序
 # hostname = chl.tf.cn, wechat.tf.cn
-http-response ^https?:\/\/chl\.tf\.cn\/channelmg\/sys\/socso\/order\/queryOrderInfo "imgUrl" "fmz200"
+http-response-jq ^https?:\/\/chl\.tf\.cn\/channelmg\/sys\/socso\/order\/queryOrderInfo 'delpaths([["imgUrl"],["fmz200"]])'
 
 # > 途家民宿
 # hostname = client.tujia.com
@@ -5713,7 +5713,7 @@ http-response-jq ^https:\/\/app-conf\.ds\.163\.com\/v\d\/app\/base\/conf\/static
 
 # > 微信公众号
 # hostname = mp.weixin.qq.com
-http-response ^https?:\/\/mp\.weixin\.qq\.com\/mp\/getappmsgad advertisement fmz200
+http-response-jq ^https?:\/\/mp\.weixin\.qq\.com\/mp\/getappmsgad 'delpaths([["advertisement"],["fmz200"]])'
 
 
 # >>>>>>>>>>>>>>> ✅ X ✅ <<<<<<<<<<<<<<
@@ -5743,7 +5743,7 @@ http-response-jq ^https:\/\/acs\.m\.goofish\.com\/gw\/mtop\.taobao\.idle\.circle
 
 # > 小特 - 首选特斯拉中文社区
 # hostname = lcen.xiaote.net
-http-response ^https?:\/\/lcen\.xiaote\.net\/api\/graphql screenSplashAd fmz200
+http-response-jq ^https?:\/\/lcen\.xiaote\.net\/api\/graphql 'delpaths([["screenSplashAd"],["fmz200"]])'
 
 # > 小宇宙
 # hostname = api.xiaoyuzhoufm.com
@@ -5784,8 +5784,8 @@ http-response ^https:\/\/api\.zhihu\.com\/search\/recommend_query\/v2\? "recomme
 
 # > 转转
 # hostname = app.zhuanzhuan.com
-http-response ^https?:\/\/app\.zhuanzhuan\.com\/zz\/v2\/zzinfoshow\/getfeedflowinfo\? userRed fmz200
-http-response ^https?:\/\/app\.zhuanzhuan\.com\/zz\/v2\/zzinfoshow\/getchoicegoodsinfos infoData fmz200
+http-response-jq ^https?:\/\/app\.zhuanzhuan\.com\/zz\/v2\/zzinfoshow\/getfeedflowinfo\? 'delpaths([["userRed"],["fmz200"]])'
+http-response-jq ^https?:\/\/app\.zhuanzhuan\.com\/zz\/v2\/zzinfoshow\/getchoicegoodsinfos 'delpaths([["infoData"],["fmz200"]])'
 
 
 

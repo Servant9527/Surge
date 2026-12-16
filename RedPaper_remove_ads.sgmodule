@@ -1,17 +1,17 @@
 #!name=小红书去广告
-#!desc=过滤信息流推广，移除图片及视频水印，如有异常，请先清除缓存再尝试。（2026-12-16 09:48:23 更新）
+#!desc=过滤信息流推广，移除图片及视频水印，如有异常，请先清除缓存再尝试。（2026-12-16 10:15:03 更新）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/RedPaper.png
 #!category=去广告
-#!date=2026-12-16 09:48:23
+#!date=2026-12-16 10:15:03
 
 [Rule]
 AND, ((PROTOCOL, QUIC), (DOMAIN-SUFFIX, xiaohongshu.com)), REJECT
 
 [Body Rewrite]
-http-response (?i)^https:\/\/edith\.xiaohongshu\.com\/api\/sns\/v1\/search\/banner_list$ data {}
-http-response (?i)^https:\/\/edith\.xiaohongshu\.com\/api\/sns\/v1\/search\/hot_list$ data.items []
-http-response (?i)^https:\/\/edith\.xiaohongshu\.com\/api\/sns\/v4\/search\/hint data.hint_words []
-http-response (?i)^https:\/\/edith\.xiaohongshu\.com\/api\/sns\/v4\/search\/trending\? data.queries data.hint_word
+http-response-jq (?i)^https:\/\/edith\.xiaohongshu\.com\/api\/sns\/v1\/search\/banner_list$ '.data = {}'
+http-response-jq (?i)^https:\/\/edith\.xiaohongshu\.com\/api\/sns\/v1\/search\/hot_list$ '.data.items = []'
+http-response-jq (?i)^https:\/\/edith\.xiaohongshu\.com\/api\/sns\/v4\/search\/hint '.data.hint_words = []'
+http-response-jq (?i)^https:\/\/edith\.xiaohongshu\.com\/api\/sns\/v4\/search\/trending\? 'delpaths([["data","queries"],["data","hint_word"]])'
 
 [Map Local]
 (?i)^https:\/\/edith\.xiaohongshu\.com\/api\/sns\/v1\/surprisebox\/(?:get_style|open|submit_action) data-type=text data="{}" status-code=200 header="Content-Type:application/json"

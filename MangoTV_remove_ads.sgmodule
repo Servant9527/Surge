@@ -1,8 +1,8 @@
 #!name=芒果TV去广告
-#!desc=移除开屏广告、信息流广告、播放页广告，精简我的页面。（2026-12-16 10:08:29 更新）
+#!desc=移除开屏广告、信息流广告、播放页广告，精简我的页面。（2026-12-16 10:15:03 更新）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/Mango_TV.png
 #!category=去广告
-#!date=2026-12-16 10:08:29
+#!date=2026-12-16 10:15:03
 
 [Rule]
 DOMAIN, credits.bz.mgtv.com, REJECT
@@ -20,7 +20,7 @@ DOMAIN, vip.bz.mgtv.com, REJECT
 DOMAIN-SUFFIX, da.mgtv.com, REJECT
 
 [Body Rewrite]
-http-response (?i)^https?:\/\/mobile\.api\.(mgtv|hunantv)\.com\/mobile\/config\? data.dc_adConfig data.XmsellSwitch
+http-response-jq (?i)^https?:\/\/mobile\.api\.(mgtv|hunantv)\.com\/mobile\/config\? 'delpaths([["data","dc_adConfig"],["data","XmsellSwitch"]])'
 http-response-jq (?i)^https:\/\/me\.bz\.mgtv\.com\/v3\/module\/list\? ".data.list |= map(select(.id | IN(1, 2, 4, 7))) | .data.list |= map(if .moduleType == 2 then .data |= map(select(.moduleType == 11)) elif .moduleType == 4 then .data |= map(select(.moduleType == 14 or .moduleType == 23)) elif .moduleType == 7 then .data |= map(select(.moduleType == 16 and .title != \"音乐广场\")) else . end)"
 http-response-jq (?i)^https:\/\/me\.bz\.mgtv\.com\/v4\/module\/list\? ".data.list |= (map(select(.id != 3 and .id != 7))|map(if .id==2 then .data|=map(select(.id!=65))elif .id==4 then .data|=map(select(.title!=\"追更banner\" and .id!=57))elif .id==5 then .data|=(map(select(.id==9 or .id==13))|map(if .id==9 then .list|=map(select(.id==20 or .id==60 or .id==18)) else . end))elif .id==6 then .data|=map(select(.id==15)) else . end))"
 http-response-jq (?i)^https?:\/\/dc\d?\.bz\.mgtv\.com\/dynamic\/v\d\/channel\/index\/\w 'delpaths([["adInfo"]])'

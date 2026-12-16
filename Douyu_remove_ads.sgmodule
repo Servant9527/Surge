@@ -1,8 +1,8 @@
 #!name=斗鱼去广告
-#!desc=移除开屏、首页视频流、首页轮播图广告，移除直播间悬浮窗。（2026-12-16 10:08:29 更新）
+#!desc=移除开屏、首页视频流、首页轮播图广告，移除直播间悬浮窗。（2026-12-16 10:15:03 更新）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/Douyu.png
 #!category=去广告
-#!date=2026-12-16 10:08:29
+#!date=2026-12-16 10:15:03
 
 [Rule]
 URL-REGEX, "^http:\/\/linkmicschedule\.douyucdn\.cn\/im_schedule\/im_gate_list", REJECT
@@ -13,7 +13,7 @@ DOMAIN, stun1.qvb.qcloud.com, REJECT
 
 [Body Rewrite]
 http-response-jq (?i)^https:\/\/apiv2\.douyucdn\.cn\/japi\/entrance\/roomRes\/nc\/m\/list 'delpaths([["data","pendant_a"],["data","entrance_d"]])'
-http-response (?i)^https:\/\/venus\.douyucdn\.cn\/venus\/config\/static\/update.+keyCodeSet=flow_config greatGodGameSitterSwitch followMoreAnchorEntrance
+http-response-jq (?i)^https:\/\/venus\.douyucdn\.cn\/venus\/config\/static\/update.+keyCodeSet=flow_config 'delpaths([["greatGodGameSitterSwitch"],["followMoreAnchorEntrance"]])'
 
 [Map Local]
 (?i)^https:\/\/rtbapi\.douyucdn\.cn\/japi\/sign\/app\/getinfo data-type=text data="{}" status-code=200 header="Content-Type:application/json"
