@@ -1,8 +1,8 @@
 #!name=酷狗音乐去广告
-#!desc=移除开屏广告、应用各类弹窗、各类横幅广告、评论区广告和播放器界面广告。（2026-12-10 更新）
+#!desc=移除开屏广告、应用各类弹窗、各类横幅广告、评论区广告和播放器界面广告。（2026-12-16 10:17:16 更新）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/KuGou.png
 #!category=去广告
-#!date=2026-12-10
+#!date=2026-12-16 10:17:16
 
 [Rule]
 DOMAIN, ads.service.kugou.com, REJECT
@@ -16,7 +16,7 @@ DOMAIN, splashimgretrybssdl.cloud.kugou.com, REJECT
 URL-REGEX, "^http:\/\/log\.stat\.kugou\.com\/mobile\/ad\.html", REJECT
 
 [Body Rewrite]
-http-response-jq (?i)^https:\/\/gateway(retry)?\.kugou\.com\/ocean\/v\d\/tab\/list_v\d "def namesToRemove:[\"AI帮唱\",\"长相思2\",\"K歌\",\"小说\",\"游戏\"];def removeParentIfNameMatches:if type==\"object\"then with_entries(select(.value|(type==\"object\"and .name as $name|$name|IN(namesToRemove[])|not)))|map_values(removeParentIfNameMatches)else .end;removeParentIfNameMatches"
+http-response-jq (?i)^https:\/\/gateway(retry)?\.kugou\.com\/ocean\/v\d\/tab\/list_v\d "def namesToRemove:[\"AI帮唱\",\"长相思2\",\"K歌\",\"小说\",\"游戏\"];def removeParentIfNameMatches:if type==\"object\" then with_entries(select(.value|(type==\"object\"and .name as $name|$name|IN(namesToRemove[])|not)))|map_values(removeParentIfNameMatches)else . end;removeParentIfNameMatches"
 
 [Map Local]
 (?i)^https:\/\/fx\.service\.kugou\.com\/mfx-kugoulive\/ad\/ data-type=text data="{}" status-code=200 header="Content-Type:application/json"
