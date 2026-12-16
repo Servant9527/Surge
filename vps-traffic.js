@@ -2,7 +2,7 @@
 // 固定显示上下行，0也显示，保证对齐
 // v4 新增：国内免流合计（15 台 CN 机）与国外免流合计（SG01/02/03）
 
-const API_URL = "http://23.238.91.5:8900/?token=vps-traffic-2026";
+const API_URL = "https://traffic.mad.loc.cc/?token=vps-traffic-2026";
 const API_BACKUP = "http://39.98.71.108:8899/?token=vps-traffic-2026";
 
 function padRight(s, n) {
