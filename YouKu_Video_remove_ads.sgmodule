@@ -1,8 +1,8 @@
 #!name=优酷视频去广告
-#!desc=移除开屏广告、视频广告、信息流广告。其余广告由于请求已加密，故无法移除。（2026-12-10 更新）
+#!desc=移除开屏广告、视频广告、信息流广告。其余广告由于请求已加密，故无法移除。（2026-12-16 10:08:29 更新）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/YouKu_Video.png
 #!category=去广告
-#!date=2026-12-10
+#!date=2026-12-16 10:08:29
 
 [Rule]
 DOMAIN, push.m.youku.com, DIRECT
@@ -31,8 +31,8 @@ DOMAIN, pre-acs.youku.com, REJECT
 DOMAIN, youku-acs.m.taobao.com, REJECT
 
 [Body Rewrite]
-http-response-jq (?i)^https:\/\/un-acs\.youku\.com\/gw\/mtop\.youku\.play\.ups\.appinfo\.get 'delpaths([["data.data.ad"], ["data.data.watermark"], ["data.data.ykad"]])'
-http-response-jq (?i)^https:\/\/push\.m\.youku\.com\/collect-api\/get_push_interval_config_wx\? 'delpaths([["data.tipContent"], ["data.tipContentNew"]])'
+http-response-jq (?i)^https:\/\/un-acs\.youku\.com\/gw\/mtop\.youku\.play\.ups\.appinfo\.get 'delpaths([["data","data","ad"],["data","data","watermark"],["data","data","ykad"]])'
+http-response-jq (?i)^https:\/\/push\.m\.youku\.com\/collect-api\/get_push_interval_config_wx\? 'delpaths([["data","tipContent"],["data","tipContentNew"]])'
 
 [MITM]
 hostname = %APPEND% push.m.youku.com, un-acs.youku.com

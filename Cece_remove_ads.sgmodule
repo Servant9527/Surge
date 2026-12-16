@@ -1,13 +1,13 @@
 #!name=测测去广告
-#!desc=移除开屏广告、活动皮肤、各类弹窗及横幅、金刚位红点文字，精简首页标签及搜索页面。（2026-12-10 更新）
+#!desc=移除开屏广告、活动皮肤、各类弹窗及横幅、金刚位红点文字，精简首页标签及搜索页面。（2026-12-16 10:08:29 更新）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/Cece.png
 #!category=去广告
-#!date=2026-12-10
+#!date=2026-12-16 10:08:29
 
 [Body Rewrite]
-http-response-jq (?i)^https:\/\/api\.cece\.com\/user\/init\? 'delpaths([["data.launch_img_url"], ["data.launch_goto_url"]])'
+http-response-jq (?i)^https:\/\/api\.cece\.com\/user\/init\? 'delpaths([["data","launch_img_url"],["data","launch_goto_url"]])'
 http-response (?i)^https:\/\/api\.cece\.com\/common\/app\/app_config\? data.is_new_year data.spring_festival
-http-response-jq (?i)^https:\/\/api\.cece\.com\/common\/app\/app_config\? 'delpaths([["data.activity_list"], ["data.fortune_ab_config"]])'
+http-response-jq (?i)^https:\/\/api\.cece\.com\/common\/app\/app_config\? 'delpaths([["data","activity_list"],["data","fortune_ab_config"]])'
 http-response-jq (?i)^https:\/\/api\.cece\.com\/chart\/tools\/home_10_tools\? ".data.tools |= map(del(.icon_tip_image))"
 http-response-jq (?i)^https:\/\/api\.cece\.com\/user\/index\/tab_list\? ".data.tabs |= map(select(.type != \"shop\"))"
 http-response (?i)^https:\/\/api\.cece\.com\/common\/app\/risk_entrance\? data.ai_fortune_show_ask_tool data.ai_sign_show_ask_tool

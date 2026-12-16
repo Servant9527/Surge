@@ -1,16 +1,16 @@
 #!name=得间小说去广告
-#!desc=移除开屏广告、章末广告，移除扉页广告提示、听书界面广告提示、搜索栏填充词。（2026-12-10 更新）
+#!desc=移除开屏广告、章末广告，移除扉页广告提示、听书界面广告提示、搜索栏填充词。（2026-12-16 10:08:29 更新）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/iReaderDejian.png
 #!category=去广告
-#!date=2026-12-10
+#!date=2026-12-16 10:08:29
 
 [Rule]
 DOMAIN, smad.ms.zhangyue.net, REJECT
 DOMAIN, saad.ms.zhangyue.net, REJECT
 
 [Body Rewrite]
-http-response-jq (?i)^https:\/\/dj\.palmestore\.com\/zybk\/api\/powerup\/userGroup\? 'delpaths([["body.sevenDaysAd"], ["body.shortPlayShow"], ["body.sdkShortPlayAB"]])'
-http-response-jq (?i)^https:\/\/dj\.palmestore\.com\/zybk\/api\/search\/index\? 'delpaths([["body.keywords"]])'
+http-response-jq (?i)^https:\/\/dj\.palmestore\.com\/zybk\/api\/powerup\/userGroup\? 'delpaths([["body","sevenDaysAd"],["body","shortPlayShow"],["body","sdkShortPlayAB"]])'
+http-response-jq (?i)^https:\/\/dj\.palmestore\.com\/zybk\/api\/search\/index\? 'delpaths([["body","keywords"]])'
 
 [Map Local]
 (?i)^https:\/\/dj\.palmestore\.com\/djad\/ data-type=text data="{}" status-code=200 header="Content-Type:application/json"

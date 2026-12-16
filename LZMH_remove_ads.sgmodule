@@ -1,11 +1,11 @@
 #!name=联掌门户去广告
-#!desc=移除开屏广告、弹窗，移除首页、服务和发现页面无用内容。（2026-12-10 更新）
+#!desc=移除开屏广告、弹窗，移除首页、服务和发现页面无用内容。（2026-12-16 10:08:29 更新）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/LZMH.png
 #!category=去广告
-#!date=2026-12-10
+#!date=2026-12-16 10:08:29
 
 [Body Rewrite]
-http-response-jq (?i)^https:\/\/lzmh\.lz-qs\.com:6025\/lzmh_app_api\/api\/v2\/user\/getUserBaseInfoAndConfig\? 'delpaths([["value.config"]])'
+http-response-jq (?i)^https:\/\/lzmh\.lz-qs\.com:6025\/lzmh_app_api\/api\/v2\/user\/getUserBaseInfoAndConfig\? 'delpaths([["value","config"]])'
 
 [Map Local]
 (?i)^https:\/\/lzmh\.lz-qs\.com:6025\/lzmh_app_api\/api\/v1\/app3rd\/getApp3rdGenreList\? data-type=text data="{}" status-code=200 header="Content-Type:application/json"

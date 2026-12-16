@@ -1,8 +1,8 @@
 #!name=YY去广告
-#!desc=移除开屏广告、应用内弹窗，精简底栏和我的页面。（2026-12-10 更新）
+#!desc=移除开屏广告、应用内弹窗，精简底栏和我的页面。（2026-12-16 10:08:29 更新）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/YY_Voice.png
 #!category=去广告
-#!date=2026-12-10
+#!date=2026-12-16 10:08:29
 
 [Rule]
 DOMAIN, splash.yy.com, REJECT
@@ -11,7 +11,7 @@ DOMAIN, ysad.yy.com, REJECT
 
 [Body Rewrite]
 http-response-jq (?i)^https:\/\/yyapp-idx\.yy\.com\/mobyy\/nav\/index\/idx\? ".data[].modules |= map(select(.name != \"新版本滚动条\" and .name != \"通栏轮播\" and .name != \"新静默位\"))"
-http-response-jq (?i)^https:\/\/tab\.yy\.com\/tabs\? 'delpaths([["data.tabsForSelect"]])'
+http-response-jq (?i)^https:\/\/tab\.yy\.com\/tabs\? 'delpaths([["data","tabsForSelect"]])'
 http-response-jq (?i)^https:\/\/tab\.yy\.com\/tabs\? ".data.tabs |= map(select(.alias == \"follow\" or .alias == \"im\" or .alias == \"me\"))"
 http-response-jq (?i)^https:\/\/personal-center\.yy\.com\/personalCenter\/list\? ".data.modules |= map(select(.moduleName != \"Banner轮播\")) | .data.modules |= map(if has(\"entrances\") then .entrances |= map(select(.bizCode|IN(\"jishijiedaikuan\",\"duxiaoman2\",\"chongzhi\",\"freeData\")|not)) else . end)"
 

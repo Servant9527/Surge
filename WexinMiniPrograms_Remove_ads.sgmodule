@@ -1,8 +1,8 @@
 #!name=微信小程序去广告
-#!desc=收录常用小程序的去广告，作者署名在插件内。（2026-12-16 09:48:23 更新）
+#!desc=收录常用小程序的去广告，作者署名在插件内。（2026-12-16 10:08:29 更新）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/WeixinMiniPrograms.png
 #!category=去广告
-#!date=2026-12-16 09:48:23
+#!date=2026-12-16 10:08:29
 
 [Rule]
 DOMAIN, wxsnsdy.wxs.qq.com, REJECT
@@ -14,11 +14,11 @@ DOMAIN, e.jparking.cn, REJECT
 
 [Body Rewrite]
 http-response-jq (?i)^https:\/\/mcsp\.cloudpnr\.com\/api\/miniapp\/popular\/T_MINIAPP$ 'delpaths([["data"]])'
-http-response-jq (?i)^https:\/\/saas-ad\.cloudpnr\.com\/huifuad-base-api\/api\/tactics\/ad$ 'delpaths([["data[0]"], ["data[1]"], ["data[2]"]])'
-http-response-jq (?i)^https:\/\/rms\.meituan\.com\/api\/v1\/rmsmina\/c\/queryShopPortalInfo\? 'delpaths([["data.popUpWindows"]])'
+http-response-jq (?i)^https:\/\/saas-ad\.cloudpnr\.com\/huifuad-base-api\/api\/tactics\/ad$ 'delpaths([["data",0],["data",1],["data",2]])'
+http-response-jq (?i)^https:\/\/rms\.meituan\.com\/api\/v1\/rmsmina\/c\/queryShopPortalInfo\? 'delpaths([["data","popUpWindows"]])'
 http-response-jq (?i)^https:\/\/chong\.qq\.com\/tws\/wxmobile\/GetProduct4App\? "del(.respInfo.reserveProductList) | .respInfo.shortcut |= map(select(.name != \"充流量\" and .name != \"领话费券\"))"
 http-response-jq (?i)^https:\/\/chong\.qq\.com\/tws\/wxmobile4app\/GetSecondProduct\? "del(.respInfo.productList) | .respInfo.shortcut |= map(select(.name != \"充流量\" and .name != \"领话费券\"))"
-http-response-jq (?i)^https:\/\/chong\.qq\.com\/tws\/usernumberinfo\/GetUserInfo\? 'delpaths([["data.request.number.markSeat.servicehallOperList"], ["data.request.number.servicehallOperList"], ["data.request.number.markSeat.servicehallFuncList"], ["data.request.number.servicehallFuncList"]])'
+http-response-jq (?i)^https:\/\/chong\.qq\.com\/tws\/usernumberinfo\/GetUserInfo\? 'delpaths([["data","request","number","markSeat","servicehallOperList"],["data","request","number","servicehallOperList"],["data","request","number","markSeat","servicehallFuncList"],["data","request","number","servicehallFuncList"]])'
 
 [Map Local]
 (?i)^https:\/\/webapi\.qmai\.cn\/web\/catering\/advertising\/ data-type=text data="{}" status-code=200 header="Content-Type:application/json"

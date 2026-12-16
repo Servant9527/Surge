@@ -1,13 +1,13 @@
 #!name=华尔街见闻去广告
-#!desc=移除开屏广告、文末广告、信息流广告，精简底栏。（2026-12-10 更新）
+#!desc=移除开屏广告、文末广告、信息流广告，精简底栏。（2026-12-16 10:08:29 更新）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/FinanceNews.png
 #!category=去广告
-#!date=2026-12-10
+#!date=2026-12-16 10:08:29
 
 [Body Rewrite]
 http-response-jq (?i)^https:\/\/api-one-wscn\.awtmt\.com\/apiv1\/kvconfig\/items\/tabbarconfig1$ ".data.items |= [.[] | select(.key == \"news\" or .key == \"live\")]"
-http-response-jq (?i)^https:\/\/api-one-wscn\.awtmt\.com\/apiv1\/content\/articles\/ 'delpaths([["data.recommend_vip_img_uri"]])'
-http-response-jq (?i)^https:\/\/api-one-wscn\.awtmt\.com\/\/apiv1\/kvconfig\/items\/membersrights$ 'delpaths([["data.vip_article"]])'
+http-response-jq (?i)^https:\/\/api-one-wscn\.awtmt\.com\/apiv1\/content\/articles\/ 'delpaths([["data","recommend_vip_img_uri"]])'
+http-response-jq (?i)^https:\/\/api-one-wscn\.awtmt\.com\/\/apiv1\/kvconfig\/items\/membersrights$ 'delpaths([["data","vip_article"]])'
 
 [Map Local]
 (?i)^https:\/\/api-one-wscn\.awtmt\.com\/apiv1\/advertising\/ data-type=text data="{}" status-code=200 header="Content-Type:application/json"
