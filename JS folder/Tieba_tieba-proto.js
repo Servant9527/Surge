@@ -155,8 +155,10 @@ if(resStatus !== 200) {
 
         const personalizedResIdlObj = PersonalizedResIdl.fromBinary(binaryBody,{readUnknownField: true});
         removeGoodsInfo(personalizedResIdlObj.data.bannerList?.app);
+        const filterVideoRaw = String(argOptions.per_filter_video_thread).replace(/"/g, '').trim().toLowerCase();
+        const filterVideo = filterVideoRaw === '1' || filterVideoRaw === 'true';
         personalizedResIdlObj.data.threadList = removeThread(personalizedResIdlObj.data.threadList,
-            +argOptions.per_filter_video_thread);
+            filterVideo);
         if(personalizedResIdlObj.data.liveAnswer){
             console.log('去除推荐页上方的banner广告');
             personalizedResIdlObj.data.liveAnswer = null;
