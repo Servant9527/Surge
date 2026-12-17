@@ -15,7 +15,7 @@ function render(){
     lines.push(`📍 定位：${flag(info.countryCode)}${info.country} ${info.city}`);
     lines.push(`🕗 时区：${info.timezone}  🪙 ${info.currency}`);
   }
-  lines.push(`${icon} 谷歌送中（${POLICY}组）：${google}`);
+  lines.push(`${icon} 谷歌送中：${google}（${POLICY}）`);
   try{
     if(typeof $network!=="undefined"){
       if($network.wifi&&$network.wifi.ssid) lines.push(`📶 WiFi：${$network.wifi.ssid}`);
