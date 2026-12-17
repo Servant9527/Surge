@@ -18,6 +18,8 @@ RULE-SET:https://cdn.jsdelivr.net/gh/Servant9527/Surge-rule@main/China.list = se
 
 [Rule]
 DOMAIN-SUFFIX,getip.online,{{{DirectPolicy}}}
+DOMAIN-SUFFIX,sit.loc.cc,{{{DirectPolicy}}}
+DOMAIN-SUFFIX,ccwu.cc,{{{DirectPolicy}}}
 IP-CIDR,223.5.5.5/32,{{{DirectPolicy}}},no-resolve
 IP-CIDR,1.1.1.1/32,{{{LandingPolicy}}},no-resolve
 IP-CIDR,8.8.8.8/32,{{{LandingPolicy}}},no-resolve
