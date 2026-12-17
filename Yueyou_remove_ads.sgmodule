@@ -1,8 +1,8 @@
 #!name=阅友去广告
-#!desc=移除开屏广告、弹窗广告和阅读页面广告，移除底栏福利按钮。（2026-12-16 10:08:29 更新）
+#!desc=移除开屏广告、弹窗广告和阅读页面广告，移除底栏福利按钮。（2026-12-16 10:08:29 更新）（2026-12-17 20:52 更新）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/Yueyou.png
 #!category=去广告
-#!date=2026-12-16 10:08:29
+#!date=2026-12-17 20:52
 
 [Rule]
 DOMAIN, ads.reader.yueyouxs.com, REJECT

@@ -1,8 +1,8 @@
 #!name=中国人保去广告
-#!desc=移除中国人保开屏广告和应用内广告（2026-12-16 09:48:23 更新）
+#!desc=移除中国人保开屏广告和应用内广告（2026-12-16 09:48:23 更新）（2026-12-17 20:52 更新）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/PICC_Insurance.png
 #!category=去广告
-#!date=2026-12-16 09:48:23
+#!date=2026-12-17 20:52
 
 [Map Local]
 (?i)^https:\/\/zgrb\.epicc\.com\.cn\/G-HAPP\/a\/update\/startupPage\/v1 data-type=text data="{}" status-code=200 header="Content-Type:application/json"

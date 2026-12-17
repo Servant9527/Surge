@@ -1,8 +1,8 @@
 #!name=汽水音乐去广告
-#!desc=移除开屏广告、弹窗广告、播放器推广、歌曲详情界面视频推广、播放页面的歌曲视频，精简首页和我的页面。（2026-12-16 10:15:03 更新）
+#!desc=移除开屏广告、弹窗广告、播放器推广、歌曲详情界面视频推广、播放页面的歌曲视频，精简首页和我的页面。（2026-12-16 10:15:03 更新）（2026-12-17 20:52 更新）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/SodaMusic.png
 #!category=去广告
-#!date=2026-12-16 10:15:03
+#!date=2026-12-17 20:52
 
 [Body Rewrite]
 http-response-jq (?i)^https:\/\/tnc\d-(bjlgy|ali[a-z]{2})\d?\.zijieapi\.com\/get_domains\/v\d\/\? 'delpaths([["data","opaque_data_enabled"],["data","ttnet_http_dns_enabled"]])'

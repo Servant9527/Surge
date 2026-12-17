@@ -1,6 +1,7 @@
 #!name=IP信息
 #!category=面板
-#!desc=IP信息面板
+#!desc=IP信息面板（2026-12-17 20:52 更新）
+#!date=2026-12-17 20:52
 [Panel]
 IP信息=script-name=IP信息
 [Script]

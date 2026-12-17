@@ -1,8 +1,8 @@
 #!name=快看漫画去广告
-#!desc=移除开屏广告、悬浮窗、漫画广告、社区广告、各类弹窗，精简顶部标签、我的页面。（2026-12-16 09:48:23 更新）
+#!desc=移除开屏广告、悬浮窗、漫画广告、社区广告、各类弹窗，精简顶部标签、我的页面。（2026-12-16 09:48:23 更新）（2026-12-17 20:52 更新）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/KuaiKanComic.png
 #!category=去广告
-#!date=2026-12-16 09:48:23
+#!date=2026-12-17 20:52
 
 [Rule]
 DOMAIN, ad.v3mh.com, REJECT

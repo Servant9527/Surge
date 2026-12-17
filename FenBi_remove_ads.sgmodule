@@ -1,8 +1,8 @@
 #!name=粉笔去广告
-#!desc=移除开屏广告、弹窗广告、悬浮广告、热门搜索，移除底栏皮肤，精简我的页面。（2026-12-16 10:08:29 更新）
+#!desc=移除开屏广告、弹窗广告、悬浮广告、热门搜索，移除底栏皮肤，精简我的页面。（2026-12-16 10:08:29 更新）（2026-12-17 20:52 更新）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/FenBi.png
 #!category=去广告
-#!date=2026-12-16 10:08:29
+#!date=2026-12-17 20:52
 
 [Body Rewrite]
 http-response-jq (?i)^https:\/\/hera-webapp\.fenbi\.com\/(iphone|ipad)\/recommend\/info\? 'delpaths([["data","rollingBanner"]])'

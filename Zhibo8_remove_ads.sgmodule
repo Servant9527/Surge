@@ -1,8 +1,8 @@
 #!name=直播吧去广告
-#!desc=移除信息流广告、横幅广告、弹窗广告、皮肤配置、悬浮挂件、热门搜索，移除青少年模式，精简我的页面。（2026-12-16 10:08:29 更新）
+#!desc=移除信息流广告、横幅广告、弹窗广告、皮肤配置、悬浮挂件、热门搜索，移除青少年模式，精简我的页面。（2026-12-16 10:08:29 更新）（2026-12-17 20:52 更新）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/Zhibo8.png
 #!category=去广告
-#!date=2026-12-16 10:08:29
+#!date=2026-12-17 20:52
 
 [Body Rewrite]
 http-response-jq (?i)^https:\/\/headline\.qiumibao\.com\/recommend\/list\? ".news|=map(select(.model==\"news\" or .model==\"video\"))"

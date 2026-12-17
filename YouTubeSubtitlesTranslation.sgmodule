@@ -1,8 +1,8 @@
 #!name=YouTube双语翻译
-#!desc=字幕增强及双语翻译，支持Youtube Music歌词翻译。此插件需要置于YouTube去广告插件之下，且和YouTube去广告插件的歌词翻译冲突，不支持tvOS设备。（2026-12-16 09:48:23 更新）
+#!desc=字幕增强及双语翻译，支持Youtube Music歌词翻译。此插件需要置于YouTube去广告插件之下，且和YouTube去广告插件的歌词翻译冲突，不支持tvOS设备。（2026-12-16 09:48:23 更新）（2026-12-17 20:52 更新）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/YouTube.png
 #!category=功能增强
-#!date=2026-12-16 09:48:23
+#!date=2026-12-17 20:52
 #!arguments=Type:"\"Official\"",AutoCC:"",ShowOnly:"",Position:"\"Forward\""
 #!arguments-desc=Type: 字幕类型\n请选择要使用的字幕，双语字幕将使用您选择类型呈现。\n可选值: "Official", "Translate"\n\nAutoCC: 自动显示翻译字幕\n开启后总是自动开启显示字幕\n可选值: true, false\n\nShowOnly: 仅显示“自动翻译”字幕\n开启后仅显示“自动翻译”后的字幕，不显原文字幕。\n可选值: true, false\n\nPosition: 原文字幕位置\n原文字幕的显示位置\n可选值: "Forward", "Reverse"
 

@@ -1,8 +1,8 @@
 #!name=脉脉去广告
-#!desc=移除开屏广告、信息流广告、横幅推广、相关帖子推荐。（2026-12-16 09:48:23 更新）
+#!desc=移除开屏广告、信息流广告、横幅推广、相关帖子推荐。（2026-12-16 09:48:23 更新）（2026-12-17 20:52 更新）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/MaiMai.png
 #!category=去广告
-#!date=2026-12-16 09:48:23
+#!date=2026-12-17 20:52
 
 [Body Rewrite]
 http-response-jq (?i)^https:\/\/(h3\.)?open\.taou\.com\/maimai\/feed\/v6\/detail_recommend_feeds\? 'delpaths([["feeds"]])'

@@ -1,8 +1,8 @@
 #!name=爱奇艺去广告
-#!desc=移除开屏广告、焦点图广告、瀑布流广告、搜索页面广告、移除青少年弹窗，精简底栏和我的页面。（2026-12-16 10:15:03 更新）
+#!desc=移除开屏广告、焦点图广告、瀑布流广告、搜索页面广告、移除青少年弹窗，精简底栏和我的页面。（2026-12-16 10:15:03 更新）（2026-12-17 20:52 更新）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/iQiYi_Video.png
 #!category=去广告
-#!date=2026-12-16 10:15:03
+#!date=2026-12-17 20:52
 
 [Rule]
 IP-CIDR, 103.44.59.54/32, REJECT, no-resolve

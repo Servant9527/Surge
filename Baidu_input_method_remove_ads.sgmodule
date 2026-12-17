@@ -1,8 +1,8 @@
 #!name=百度输入法去广告
-#!desc=过滤百度输入法广告，替换个人主页随机图。（2026-12-16 09:48:23 更新）
+#!desc=过滤百度输入法广告，替换个人主页随机图。（2026-12-16 09:48:23 更新）（2026-12-17 20:52 更新）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/Baidu_input_method.png
 #!category=去广告
-#!date=2026-12-16 09:48:23
+#!date=2026-12-17 20:52
 
 [Map Local]
 (?i)^https?:\/\/mime\.baidu\.com\/v5\/start_screen_ads\/list data-type=text data="{}" status-code=200 header="Content-Type:application/json"

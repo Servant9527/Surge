@@ -1,8 +1,8 @@
 #!name=朴朴超市去广告
-#!desc=移除超市去开屏广告，移除首页顶部轮播图和图标广告、启动小弹图广告、首页右下角悬浮动画、搜索热搜榜、搜索建议词、搜索发现热词、订单页面商，精简我的页面。（2026-12-16 09:48:23 更新）
+#!desc=移除超市去开屏广告，移除首页顶部轮播图和图标广告、启动小弹图广告、首页右下角悬浮动画、搜索热搜榜、搜索建议词、搜索发现热词、订单页面商，精简我的页面。（2026-12-16 09:48:23 更新）（2026-12-17 20:52 更新）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/PuPuMall.png
 #!category=去广告
-#!date=2026-12-16 09:48:23
+#!date=2026-12-17 20:52
 
 [URL Rewrite]
 (?i)^https:\/\/j1\.pupuapi\.com\/client\/account\/discount\/order - reject

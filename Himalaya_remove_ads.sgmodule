@@ -1,8 +1,8 @@
 #!name=喜马拉雅去广告
-#!desc=移除开屏广告、播放器广告、各类推荐内容，精简频道和我的页面。（2026-12-16 10:08:29 更新）
+#!desc=移除开屏广告、播放器广告、各类推荐内容，精简频道和我的页面。（2026-12-16 10:08:29 更新）（2026-12-17 20:52 更新）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/Himalaya.png
 #!category=去广告
-#!date=2026-12-16 10:08:29
+#!date=2026-12-17 20:52
 
 [Rule]
 DOMAIN, adse.ximalaya.com, REJECT

@@ -1,8 +1,8 @@
 #!name=斗鱼去广告
-#!desc=移除开屏、首页视频流、首页轮播图广告，移除直播间悬浮窗。（2026-12-16 11:01:25 更新）
+#!desc=移除开屏、首页视频流、首页轮播图广告，移除直播间悬浮窗。（2026-12-16 11:01:25 更新）（2026-12-17 20:52 更新）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/Douyu.png
 #!category=去广告
-#!date=2026-12-16 11:01:25
+#!date=2026-12-17 20:52
 
 [Rule]
 URL-REGEX, "^http:\/\/linkmicschedule\.douyucdn\.cn\/im_schedule\/im_gate_list", REJECT

@@ -1,8 +1,8 @@
 #!name=网易新闻去广告
-#!desc=移除开屏广告、置顶新闻、热搜列表和搜索栏填充词。（2026-12-16 09:48:23 更新）
+#!desc=移除开屏广告、置顶新闻、热搜列表和搜索栏填充词。（2026-12-16 09:48:23 更新）（2026-12-17 20:52 更新）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/NeteaseNews.png
 #!category=去广告
-#!date=2026-12-16 09:48:23
+#!date=2026-12-17 20:52
 
 [Rule]
 DOMAIN, nex.163.com, DIRECT

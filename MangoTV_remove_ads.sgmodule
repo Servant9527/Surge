@@ -1,8 +1,8 @@
 #!name=芒果TV去广告
-#!desc=移除开屏广告、信息流广告、播放页广告，精简我的页面。（2026-12-16 11:01:30 更新）
+#!desc=移除开屏广告、信息流广告、播放页广告，精简我的页面。（2026-12-16 11:01:30 更新）（2026-12-17 20:52 更新）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/Mango_TV.png
 #!category=去广告
-#!date=2026-12-16 11:01:30
+#!date=2026-12-17 20:52
 
 [Rule]
 DOMAIN, credits.bz.mgtv.com, REJECT

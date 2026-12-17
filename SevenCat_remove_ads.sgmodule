@@ -1,8 +1,8 @@
 #!name=七猫小说去广告
-#!desc=移除大部分七猫小说广告，但受限于七猫小说自身对MitM和VPN状态的检测，部分页面广告无法移除。（2026-12-16 11:01:30 更新）
+#!desc=移除大部分七猫小说广告，但受限于七猫小说自身对MitM和VPN状态的检测，部分页面广告无法移除。（2026-12-16 11:01:30 更新）（2026-12-17 20:52 更新）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/SevenCat.png
 #!category=去广告
-#!date=2026-12-16 11:01:30
+#!date=2026-12-17 20:52
 
 [Rule]
 DOMAIN, cdn-ad.wtzw.com, REJECT
