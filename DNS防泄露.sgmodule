@@ -1,7 +1,7 @@
 #!name=DNS防泄露
-#!desc=国内域名走阿里DoH直连、国外域名走落地问1.1.1.1/8.8.8.8，不让国内机构知道访问国外网站。依赖Servant9527/Surge-rule国内外名单；策略组名可在模块参数里改。（2026-12-17 19:50:05 更新）
+#!desc=国内域名走阿里DoH直连、国外域名走落地问1.1.1.1/8.8.8.8，不让国内机构知道访问国外网站。依赖Servant9527/Surge-rule国内外名单；策略组名可在模块参数里改。（2026-12-17 19:52:41 更新）
 #!category=功能增强
-#!date=2026-12-17 19:50:05
+#!date=2026-12-17 19:52:41
 #!arguments=DirectPolicy:直连,LandingPolicy:落地
 #!arguments-desc=DirectPolicy: 国内DoH走的策略组名，默认「直连」\nLandingPolicy: 国外DoH走的策略组名，默认「落地」
 
@@ -17,6 +17,7 @@ RULE-SET:https://cdn.jsdelivr.net/gh/Servant9527/Surge-rule@main/China.list = se
 *.cn = server:https://223.5.5.5/dns-query
 
 [Rule]
+DOMAIN-SUFFIX,getip.online,{{{DirectPolicy}}}
 IP-CIDR,223.5.5.5/32,{{{DirectPolicy}}},no-resolve
 IP-CIDR,1.1.1.1/32,{{{LandingPolicy}}},no-resolve
 IP-CIDR,8.8.8.8/32,{{{LandingPolicy}}},no-resolve
