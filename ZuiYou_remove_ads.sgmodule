@@ -1,8 +1,8 @@
 #!name=最右去广告
-#!desc=移除开屏广告、信息流广告和广告轮播图。（2026-12-10 更新）（2026-12-17 20:52 更新）
+#!desc=移除开屏广告、信息流广告和广告轮播图。（2026-12-10 更新）（2026-12-17 21:33 更新）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/ZuiYou.png
 #!category=去广告
-#!date=2026-12-17 20:52
+#!date=2026-12-17 21:33
 
 [Rule]
 DOMAIN, adapi.izuiyou.com, REJECT

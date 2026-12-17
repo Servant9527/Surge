@@ -1,8 +1,8 @@
 #!name=淘宝去广告
-#!desc=过滤淘宝开屏广告（2026-12-16 09:48:23 更新）（2026-12-17 20:52 更新）
+#!desc=过滤淘宝开屏广告（2026-12-16 09:48:23 更新）（2026-12-17 21:33 更新）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/Taobao.png
 #!category=去广告
-#!date=2026-12-17 20:52
+#!date=2026-12-17 21:33
 
 [Rule]
 DOMAIN, adashx.m.taobao.com, REJECT

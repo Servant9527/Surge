@@ -1,8 +1,8 @@
 #!name=虎嗅去广告
-#!desc=移除广告配置、信息流直播预约横幅、相关文章推荐、48小时热文推荐，精简搜索页面。（2026-12-16 10:08:29 更新）（2026-12-17 20:52 更新）
+#!desc=移除广告配置、信息流直播预约横幅、相关文章推荐、48小时热文推荐，精简搜索页面。（2026-12-16 10:08:29 更新）（2026-12-17 21:33 更新）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/Huxiu.png
 #!category=去广告
-#!date=2026-12-17 20:52
+#!date=2026-12-17 21:33
 
 [Rule]
 DOMAIN, api-ad-product.huxiu.com, REJECT

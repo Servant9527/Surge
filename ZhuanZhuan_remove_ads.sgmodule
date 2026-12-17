@@ -1,8 +1,8 @@
 #!name=转转去广告
-#!desc=移除开屏广告、应用内悬浮窗、信息流推广、商品推荐、首页弹窗，精简我的页面。（2026-12-16 10:08:29 更新）（2026-12-17 20:52 更新）
+#!desc=移除开屏广告、应用内悬浮窗、信息流推广、商品推荐、首页弹窗，精简我的页面。（2026-12-16 10:08:29 更新）（2026-12-17 21:33 更新）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/ZhuanZhuan.png
 #!category=去广告
-#!date=2026-12-17 20:52
+#!date=2026-12-17 21:33
 
 [Body Rewrite]
 http-response-jq (?i)^https:\/\/app\.zhuanzhuan\.com\/zz\/v2\/zzlogic\/mycontinenthomepage\? 'delpaths([["respData","topOpera","leftOpera"],["respData","topOpera","rightOpera2"],["respData","topActBanner"],["respData","bmArea"]])'

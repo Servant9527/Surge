@@ -1,8 +1,8 @@
 #!name=虎扑去广告
-#!desc=移除虎扑开屏广告、首页顶部推广、我的页面多余模块及各类横幅推广。（2026-12-16 09:48:23 更新）（2026-12-17 20:52 更新）
+#!desc=移除虎扑开屏广告、首页顶部推广、我的页面多余模块及各类横幅推广。（2026-12-16 09:48:23 更新）（2026-12-17 21:33 更新）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/HUPU.png
 #!category=去广告
-#!date=2026-12-17 20:52
+#!date=2026-12-17 21:33
 
 [Map Local]
 (?i)^https:\/\/games\.mobileapi\.hupu\.com\/\d\/\d\.\d\.\d+\/bplapi\/reddot\/v1\/app\/getReddot data-type=text data="{}" status-code=200 header="Content-Type:application/json"

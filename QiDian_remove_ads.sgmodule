@@ -1,8 +1,8 @@
 #!name=起点读书去广告
-#!desc=移除起点读书开屏广告、每日导读、各类弹窗、文末广告、搜索填充词，精简我的页面。（2026-12-16 10:15:03 更新）（2026-12-17 20:52 更新）
+#!desc=移除起点读书开屏广告、每日导读、各类弹窗、文末广告、搜索填充词，精简我的页面。（2026-12-16 10:15:03 更新）（2026-12-17 21:33 更新）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/QiDian.png
 #!category=去广告
-#!date=2026-12-17 20:52
+#!date=2026-12-17 21:33
 
 [Body Rewrite]
 http-response-jq (?i)^https:\/\/magev6\.if\.qidian\.com\/argus\/api\/v1\/client\/getconf$ 'delpaths([["Data","WolfEye"],["Data","CloudSetting","TeenShowFreq"]])'

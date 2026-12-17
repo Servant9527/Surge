@@ -1,8 +1,8 @@
 #!name=全民K歌去广告
-#!desc=移除开屏广告、歌房页面弹窗广告、消息页广告和我的页面广告。（2026-12-10 更新）（2026-12-17 20:52 更新）
+#!desc=移除开屏广告、歌房页面弹窗广告、消息页广告和我的页面广告。（2026-12-10 更新）（2026-12-17 21:33 更新）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/QQKSong.png
 #!category=去广告
-#!date=2026-12-17 20:52
+#!date=2026-12-17 21:33
 
 [Rule]
 DOMAIN, adsmind.gdtimg.com, REJECT

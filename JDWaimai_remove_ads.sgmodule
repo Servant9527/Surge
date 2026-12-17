@@ -1,8 +1,8 @@
 #!name=京东外卖去广告
-#!desc=移除首页推广、点评页面非美食内容、购物车及我的页面推荐、搜索发现、搜索榜单，精简我的页面。（2026-12-16 10:08:29 更新）（2026-12-17 20:52 更新）
+#!desc=移除首页推广、点评页面非美食内容、购物车及我的页面推荐、搜索发现、搜索榜单，精简我的页面。（2026-12-16 10:08:29 更新）（2026-12-17 21:33 更新）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/App_icon/120px/JDWaimai.png
 #!category=去广告
-#!date=2026-12-17 20:52
+#!date=2026-12-17 21:33
 
 [Body Rewrite]
 http-response-jq (?i)^https:\/\/color\.jddj\.com\/client\.action\?functionId=hours_home$ "del(.result.config.searchFloor.data[].searchWords) | .result.data |= map(if .tnConfigVO?.businessCode == \"nearby_HourlyGo_Operation_Tags\" then empty else . end)"
