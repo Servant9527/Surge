@@ -1,24 +1,23 @@
 #!name=[顶部]节点手动DNS
-#!desc=国外节点默认走国外DNS，此模块可以手动设置节点走国外或国内DNS，域名节点建议走国内DNS，防止在无法访问国外DNS时，域名节点仍然连通。（2026-12-22 20:00 更新）
+#!desc=国外节点默认走国外DNS，此模块可以手动设置节点走国外或国内DNS，域名节点建议走国内DNS，防止在无法访问国外DNS时，域名节点仍然连通。手动行在最前面，可覆盖自动维护行。（2026-12-22 20:07 更新）
 #!category=功能增强
-#!date=2026-12-22 20:00
-#!arguments=Domain11:manual11.invalid,Server11:https://223.5.5.5/dns-query,Domain12:manual12.invalid,Server12:https://223.5.5.5/dns-query,Domain13:manual13.invalid,Server13:https://223.5.5.5/dns-query,Domain14:manual14.invalid,Server14:https://223.5.5.5/dns-query,Domain15:manual15.invalid,Server15:https://223.5.5.5/dns-query,Domain16:manual16.invalid,Server16:https://223.5.5.5/dns-query,Domain17:manual17.invalid,Server17:https://223.5.5.5/dns-query,Domain18:manual18.invalid,Server18:https://223.5.5.5/dns-query,Domain19:manual19.invalid,Server19:https://223.5.5.5/dns-query,Domain20:manual20.invalid,Server20:https://223.5.5.5/dns-query
-#!arguments-desc=Domain11-20: 手动填的节点域名; Server11-20: 对应DNS服务器，国内填 https://223.5.5.5/dns-query，国外填 https://1.1.1.1/dns-query
+#!date=2026-12-22 20:07
+#!arguments=Domain11:manual11.invalid,Server11:https://223.5.5.5/dns-query,Backup11:https://1.12.12.12/dns-query,Domain12:manual12.invalid,Server12:https://223.5.5.5/dns-query,Backup12:https://1.12.12.12/dns-query,Domain13:manual13.invalid,Server13:https://223.5.5.5/dns-query,Backup13:https://1.12.12.12/dns-query,Domain14:manual14.invalid,Server14:https://223.5.5.5/dns-query,Backup14:https://1.12.12.12/dns-query,Domain15:manual15.invalid,Server15:https://223.5.5.5/dns-query,Backup15:https://1.12.12.12/dns-query,Domain16:manual16.invalid,Server16:https://223.5.5.5/dns-query,Backup16:https://1.12.12.12/dns-query,Domain17:manual17.invalid,Server17:https://223.5.5.5/dns-query,Backup17:https://1.12.12.12/dns-query,Domain18:manual18.invalid,Server18:https://223.5.5.5/dns-query,Backup18:https://1.12.12.12/dns-query,Domain19:manual19.invalid,Server19:https://223.5.5.5/dns-query,Backup19:https://1.12.12.12/dns-query,Domain20:manual20.invalid,Server20:https://223.5.5.5/dns-query,Backup20:https://1.12.12.12/dns-query
+#!arguments-desc=Domain11-20: 手动填的节点域名，可覆盖自动行; Server11-20: 主DNS，国内填 https://223.5.5.5/dns-query，国外填 https://1.1.1.1/dns-query; Backup11-20: 备DNS，国内填 https://1.12.12.12/dns-query，国外填 https://8.8.8.8/dns-query
 
 [Host]
-# 自动维护（助手更新，勿手动改）
-cc-node.gfwfree.com = server:https://223.5.5.5/dns-query,https://1.12.12.12/dns-query
-cc2-node.gfwfree.com = server:https://223.5.5.5/dns-query,https://1.12.12.12/dns-query
+# 手动补充（参数里填，优先于自动行）
+{{{Domain11}}} = server:{{{Server11}}},{{{Backup11}}}
+{{{Domain12}}} = server:{{{Server12}}},{{{Backup12}}}
+{{{Domain13}}} = server:{{{Server13}}},{{{Backup13}}}
+{{{Domain14}}} = server:{{{Server14}}},{{{Backup14}}}
+{{{Domain15}}} = server:{{{Server15}}},{{{Backup15}}}
+{{{Domain16}}} = server:{{{Server16}}},{{{Backup16}}}
+{{{Domain17}}} = server:{{{Server17}}},{{{Backup17}}}
+{{{Domain18}}} = server:{{{Server18}}},{{{Backup18}}}
+{{{Domain19}}} = server:{{{Server19}}},{{{Backup19}}}
+{{{Domain20}}} = server:{{{Server20}}},{{{Backup20}}}
+# 自动维护（助手更新）
+*.gfwfree.com = server:https://223.5.5.5/dns-query,https://1.12.12.12/dns-query
 icook.tw = server:https://223.5.5.5/dns-query,https://1.12.12.12/dns-query
 www.wto.org = server:https://223.5.5.5/dns-query,https://1.12.12.12/dns-query
-# 手动补充（参数里填）
-{{{Domain11}}} = server:{{{Server11}}}
-{{{Domain12}}} = server:{{{Server12}}}
-{{{Domain13}}} = server:{{{Server13}}}
-{{{Domain14}}} = server:{{{Server14}}}
-{{{Domain15}}} = server:{{{Server15}}}
-{{{Domain16}}} = server:{{{Server16}}}
-{{{Domain17}}} = server:{{{Server17}}}
-{{{Domain18}}} = server:{{{Server18}}}
-{{{Domain19}}} = server:{{{Server19}}}
-{{{Domain20}}} = server:{{{Server20}}}
