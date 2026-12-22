@@ -2,8 +2,9 @@
 // 固定显示上下行，0也显示，保证对齐
 // v4 新增：国内免流合计（15 台 CN 机）与国外免流合计（SG01/02/03）
 
-const API_URL = "https://traffic.gfwfree.com/?token=vps-traffic-2026";
-const API_BACKUP = "https://traffic2.gfwfree.com/?token=vps-traffic-2026";
+const TOKEN = (typeof $argument !== "undefined" && $argument) ? String($argument).trim() : "";
+const API_URL = "https://traffic.gfwfree.com/?token=" + TOKEN;
+const API_BACKUP = "https://traffic2.gfwfree.com/?token=" + TOKEN;
 
 function padRight(s, n) {
   s = String(s);
