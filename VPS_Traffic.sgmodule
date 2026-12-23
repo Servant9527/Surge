@@ -1,12 +1,12 @@
 #!name=VPS流量监控
-#!desc=显示VPS本月上下行流量, 数据每2分钟更新, LA01主/CN01备, 更新: 2026-12-23 08:19（token改参数填入）
-#!date=2026-12-23 08:19
+#!desc=显示VPS本月上下行流量, 数据每2分钟更新, LA01主/CN01备, 更新: 2026-12-23 08:23（token改参数填入）
+#!date=2026-12-23 08:23
 #!category=面板
 #!arguments=TOKEN:填token
 #!arguments-desc=填流量接口 token
 
 [Script]
-VPS流量监控 = type=generic, timeout=30, script-path=https://cdn.jsdelivr.net/gh/Servant9527/Surge@main/vps-traffic.js, argument="{{{TOKEN}}}"
+VPS流量监控 = type=generic, timeout=30, script-path=https://cdn.jsdelivr.net/gh/Servant9527/Surge@main/vps-traffic.js, argument={{{TOKEN}}}
 
 [Panel]
 VPS流量监控 = script-name=VPS流量监控, update-interval=120
