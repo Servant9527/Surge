@@ -70,7 +70,6 @@ try {
         obj = removeItemsWithKeywords(obj, "测贷款额");
     }
 
-    console.log(JSON.stringify(obj))
     $done({ body: JSON.stringify(obj) });
 } catch (e) {
     console.error(e);
