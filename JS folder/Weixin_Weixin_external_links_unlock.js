@@ -8,7 +8,7 @@ let wechatExportKey = persisVal.wechatExportKey || ""; //微信的一个 key，�
 if (typeof $argument != "undefined") {
     let arg = Object.fromEntries($argument.split("&").map((item) => item.split("=")));
     useCache = arg.useCache === "true";
-    forceRedirect = arg.forceRedirect === "ture";
+    forceRedirect = arg.forceRedirect === "true";
 }
 const respBody = $response.body;
 //const cacheURL = "https://webcache.googleusercontent.com/search?q=cache:";
@@ -30,7 +30,7 @@ const isLanceX = "undefined" != typeof $native;
 
 const redirectStatus = isQuanX ? "HTTP/1.1 302 Temporary Redirect" : 302;
 const cgiDataReg = /var cgiData = ([\s\S]*);\s*<\/script>/;
-let cgiData = JSON.parse(cgiDataReg.exec(respBody)[1].replace(/\\/g, ""));
+let cgiData; try { cgiData = JSON.parse(cgiDataReg.exec(respBody)[1].replace(/\\/g, "")); } catch (e) { $done({}); }
 
 // HTML entities by https://github.com/mathiasbynens/he
 // prettier-ignore
