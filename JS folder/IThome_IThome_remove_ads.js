@@ -14,8 +14,8 @@
     }
 
     // 获取参数值
-    const removeAllBanners = $argument?.removeAllBanners !== undefined ? $argument.removeAllBanners : true;
-    const removePinnedArticles = $argument?.removePinnedArticles !== undefined ? $argument.removePinnedArticles : true;
+    const _a=typeof $argument==="string"?Object.fromEntries($argument.split("&").map(s=>{const[k,v]=s.split("=");return[k,(v||"").replace(/^"|"$/g,"")!=="false"]})) : ($argument||{}); const removeAllBanners = _a.removeAllBanners !== undefined ? _a.removeAllBanners : true;
+    const removePinnedArticles = _a.removePinnedArticles !== undefined ? _a.removePinnedArticles : true;
     
     // 移除全部横幅
     const removeAllBannersFunc = () => {
