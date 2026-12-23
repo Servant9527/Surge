@@ -1475,6 +1475,8 @@
             const reply = (status, data) => this.#response(request, status, data);
             if (request.method !== "POST") return reply(405, { error: "Use POST with a form body" });
             const headers = Object.fromEntries(Object.entries(request.headers ?? {}).map(([key, value]) => [key.toLowerCase(), value]));
+            const src = headers["origin"] || headers["referer"] || "";
+            if (!/^https:\/\/(biliverse\.github\.io|app\.bilibili\.com)(\/|$)/.test(src)) return reply(403, { error: "Forbidden origin" });
             if (headers["content-type"]?.split(";")[0].trim().toLowerCase() !== "application/x-www-form-urlencoded") return reply(415, { error: "Expected application/x-www-form-urlencoded" });
             if (typeof request.body !== "string" || request.body.length > 65536) return reply(400, { error: "Expected a form body up to 65536 characters" });
             let parts, value;
