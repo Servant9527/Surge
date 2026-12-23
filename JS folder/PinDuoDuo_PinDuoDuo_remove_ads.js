@@ -5,7 +5,8 @@ https://t.me/ibilibili
 let body = $response.body || "";
 
 const oldChunk = "https://pfile.pddpic.com/mdkd/mdkd/_next/static/chunks/9410-b8806e870a26db7d.js";
-const newChunk = "https://kelee.one/Resource/JavaScript/PinDuoDuo/9410-b8806e870a26db7d.js";
+// chunk 来源 kelee.one，2026-12-23 审 diff 镜像自仓，sha256 c8d1be67d7030928543bda26466f4935c4942c4d4328715a608437c0249d8725
+const newChunk = "https://raw.githubusercontent.com/Servant9527/Surge/main/JS%20folder/PinDuoDuo_chunk_9410.js";
 
 function replaceAllText(text, from, to) {
   let pos = text.indexOf(from);
