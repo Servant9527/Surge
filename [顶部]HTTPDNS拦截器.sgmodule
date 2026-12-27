@@ -1,8 +1,8 @@
 #!name=[顶部]HTTPDNS拦截器
-#!desc=拦截常见HTTPDNS服务，逼App走系统DNS报域名连接，防纯IP漏分流。（2026-12-27 23:44 恢复）
+#!desc=拦截常见HTTPDNS服务，逼App走系统DNS报域名连接，防纯IP漏分流。（2026-12-27 23:47 恢复）
 #!icon=https://cdn.jsdelivr.net/gh/luestr/IconResource@main/Other_icon/120px/HTTPDNS.png
 #!category=功能增强
-#!date=2026-12-27 23:44
+#!date=2026-12-27 23:47
 
 [URL Rewrite]
 (?i)^https?:\/\/appconf\.mail\.163\.com\/mailmaster\/api\/http\/urlConfig\.do$ - reject-dict
@@ -175,4 +175,4 @@ URL-REGEX,"^http:\/\/\[[0-9a-fA-F:]+\]:\d+\/httpdns\/",REJECT
 IP-CIDR,203.119.206.8/32,REJECT,no-resolve
 
 [MITM]
-hostname = %APPEND% appconf.mail.163.com, cdn.wup.huya.com, msglb.91160.com, gslbali.ximalaya.com, ucdc-upaas.uc.cn, ucdc1-upaas.uc.cn, ucdc2-upaas.uc.cn, ucdc3-upaas.uc.cn, gw-cn.jiaoliuqu.com
+hostname = %APPEND% appconf.mail.163.com, cdn.wup.huya.com, msglb.91160.com, gslbali.ximalaya.com, ucdc-upaas.uc.cn, ucdc0-upaas.uc.cn, ucdc1-upaas.uc.cn, ucdc2-upaas.uc.cn, ucdc3-upaas.uc.cn, ucdc4-upaas.uc.cn, ucdc5-upaas.uc.cn, ucdc6-upaas.uc.cn, ucdc7-upaas.uc.cn, ucdc8-upaas.uc.cn, ucdc9-upaas.uc.cn, gw-cn.jiaoliuqu.com
