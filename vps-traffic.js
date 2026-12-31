@@ -40,6 +40,7 @@ function flagFor(name) {
 function render(data) {
   try {
     const j = JSON.parse(data);
+    j.machines = j.machines.filter(m => !m.name.startsWith("BJ") && !m.name.startsWith("CN"));
     let lines = [];
     lines.push("更新: " + j.updated);
     // 国内外免流合计：国内 = 15 台 CN 机，国外 = SG01/02/03（LA 很少用来免流且另有服务，不计入）
@@ -51,7 +52,6 @@ function render(data) {
       if (m.status !== "ok") { g.off++; continue; }
       g.rx += m.rx_gb; g.tx += m.tx_gb; g.total += m.rx_gb + m.tx_gb;
     }
-    lines.push("🇨🇳 国内免流:" + padLeft(cn.total.toFixed(1) + "G", 8) + "↓" + padLeft(cn.rx.toFixed(1) + "G", 7) + " ↑" + padLeft(cn.tx.toFixed(1) + "G", 7) + (cn.off ? " (" + cn.off + "台离线)" : ""));
     lines.push("🇸🇬 国外免流:" + padLeft(sg.total.toFixed(1) + "G", 8) + "↓" + padLeft(sg.rx.toFixed(1) + "G", 7) + " ↑" + padLeft(sg.tx.toFixed(1) + "G", 7) + (sg.off ? " (" + sg.off + "台离线)" : ""));
     lines.push("");
     for (const m of [...j.machines].sort((a,b)=>(a.name.startsWith("BJ")?1:0)-(b.name.startsWith("BJ")?1:0))) {
