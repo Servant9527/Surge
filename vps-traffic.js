@@ -1,6 +1,6 @@
 // VPS流量监控面板 v4
 // 固定显示上下行，0也显示，保证对齐
-// v4 新增：国内免流合计（15 台 CN 机）与国外免流合计（SG01/02/03）
+// v4 新增：国内免流合计（15 台 CN 机）与国外免流合计（SG01/02/03/04）
 
 const TOKEN = (typeof $argument !== "undefined" && $argument) ? String($argument).trim() : "";
 const API_URL = "https://traffic.gfwfree.com/?token=" + TOKEN;
@@ -27,7 +27,7 @@ function fetchUrl(url, cb) {
 
 const FLAGS = {
   "RN-LA01": "🇺🇸", "RN-LA02": "🇺🇸", "GCP-OR": "🇺🇸",
-  "SG01": "🇸🇬", "SG02": "🇸🇬", "SG03": "🇸🇬", "TYO01": "🇯🇵", "TYO02": "🇯🇵", "TYO03": "🇯🇵", "TYO04": "🇯🇵", "FRA01": "🇩🇪", "FRA02": "🇩🇪", "FRA03": "🇩🇪", "SJC01": "🇺🇸", "SJC02": "🇺🇸", "JNB01": "🇿🇦", "JNB02": "🇿🇦",
+  "SG01": "🇸🇬", "SG02": "🇸🇬", "SG03": "🇸🇬", "SG04": "🇸🇬", "TYO01": "🇯🇵", "TYO02": "🇯🇵", "TYO03": "🇯🇵", "TYO04": "🇯🇵", "FRA01": "🇩🇪", "FRA02": "🇩🇪", "FRA03": "🇩🇪", "SJC01": "🇺🇸", "SJC02": "🇺🇸", "JNB01": "🇿🇦", "JNB02": "🇿🇦",
 };
 function displayName(name) {
   return name.startsWith("CN") ? "BJ" + name.slice(2) : name;
@@ -43,7 +43,7 @@ function render(data) {
     j.machines = j.machines.filter(m => !m.name.startsWith("BJ") && !m.name.startsWith("CN"));
     let lines = [];
     lines.push("更新: " + j.updated);
-    // 国内外免流合计：国内 = 15 台 CN 机，国外 = SG01/02/03（LA 很少用来免流且另有服务，不计入）
+    // 国内外免流合计：国内 = 15 台 CN 机，国外 = SG01/02/03/04（LA 很少用来免流且另有服务，不计入）
     let cn = { total: 0, rx: 0, tx: 0, off: 0 };
     let sg = { total: 0, rx: 0, tx: 0, off: 0 };
     for (const m of j.machines) {
